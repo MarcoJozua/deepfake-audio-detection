@@ -1,0 +1,501 @@
+audio_id,label,korpus_sumber,speaker_id,transkrip,durasi,sample_rate_asli,format_asli,lisensi,nama_file_asli,status_validasi,qc_status,qc_clip,qc_rms_db
+human_0000,Human Voice,common_voice,aa0de57bac6ce4f7891c85fd7f4f28fa,Usually in the mountains or the woods.,3.78,32000,mp3,CC-0,spontaneous-speech-en-115.mp3,ok,ok,0.0,-24.71
+human_0001,Human Voice,common_voice,25d1435d078e2b49657afb847e9c87e3,I wanted to be my own boss,2.268,32000,mp3,CC-0,spontaneous-speech-en-117.mp3,ok,ok,0.0,-24.73
+human_0002,Human Voice,common_voice,25d1435d078e2b49657afb847e9c87e3,Depends but usually four seasons.,5.76,32000,mp3,CC-0,spontaneous-speech-en-120.mp3,ok,ok,0.0,-25.61
+human_0003,Human Voice,common_voice,25d1435d078e2b49657afb847e9c87e3,"I Chopin, really good classical music",3.78,32000,mp3,CC-0,spontaneous-speech-en-121.mp3,ok,ok,0.0,-25.14
+human_0004,Human Voice,common_voice,049233d1ff79439b832f9ef80e7272ab,Yes I play the didgeridoo.,3.708,32000,mp3,CC-0,spontaneous-speech-en-18389.mp3,ok,ok,0.0,-34.17
+human_0005,Human Voice,common_voice,5774e3cb76e3ad4370fba8ad982324c8,"It is one man, one vote, in Malaysia",5.22,32000,mp3,CC-0,spontaneous-speech-en-20253.mp3,ok,ok,0.0,-21.97
+human_0006,Human Voice,common_voice,5774e3cb76e3ad4370fba8ad982324c8,Red it is my favourite colour.,7.776,32000,mp3,CC-0,spontaneous-speech-en-20254.mp3,ok,ok,0.0,-23.54
+human_0007,Human Voice,common_voice,5774e3cb76e3ad4370fba8ad982324c8,"Next day off, I'ma go traveling.",5.58,32000,mp3,CC-0,spontaneous-speech-en-20267.mp3,ok,ok,0.0,-21.88
+human_0008,Human Voice,common_voice,25b0b64ce76405a6ac8a440623d3ed30,I like all colors.,4.68,32000,mp3,CC-0,spontaneous-speech-en-20286.mp3,ok,ok,0.0,-37.35
+human_0009,Human Voice,common_voice,914deb913248dc22f751a5cdecc875ba,Yes but really in name only.,4.608,32000,mp3,CC-0,spontaneous-speech-en-20295.mp3,ok,ok,0.0029,-15.93
+human_0010,Human Voice,common_voice,4dcae38ee11d3a6606cc6cd636a3628b,The day my daughter was born was a very special day because that was the first time I became a father.,6.804,32000,mp3,CC-0,spontaneous-speech-en-27.mp3,ok,ok,0.0,-22.36
+human_0011,Human Voice,common_voice,3cf166c6b73f030b4f67eeaeba301103,"for whatever reason, I enjoy watching Nicolas Cage",6.444,32000,mp3,CC-0,spontaneous-speech-en-3.mp3,ok,ok,0.0,-29.25
+human_0012,Human Voice,common_voice,abfdf2682ff21b497c71d2b75b5a3c61,...celebrate with cake and friends and family,6.156,32000,mp3,CC-0,spontaneous-speech-en-31014.mp3,ok,ok,0.0,-30.09
+human_0013,Human Voice,common_voice,12b668a1ada1828ba795332f419d4ef7,Told my teachers I wanted to be my own boss when I grew up,5.148,32000,mp3,CC-0,spontaneous-speech-en-4.mp3,ok,ok,0.0,-29.7
+human_0014,Human Voice,common_voice,12b668a1ada1828ba795332f419d4ef7,"I wanna go hiking, in the woods",5.436,32000,mp3,CC-0,spontaneous-speech-en-5.mp3,ok,ok,0.0,-32.77
+human_0015,Human Voice,common_voice,bc210e278be1405ca446b13a02e8e56d,Where I would go to the lawyers of his and meet them.,6.84,32000,mp3,CC-0,spontaneous-speech-en-62890.mp3,ok,ok,0.0,-22.59
+human_0016,Human Voice,common_voice,e6ee41fbcd677ad50da672417b096426,We can get bogged down using technology.,5.076,32000,mp3,CC-0,spontaneous-speech-en-63002.mp3,ok,ok,0.0,-21.2
+human_0017,Human Voice,common_voice,e6ee41fbcd677ad50da672417b096426,Climate change affects us all.,4.968,32000,mp3,CC-0,spontaneous-speech-en-63004.mp3,ok,ok,0.0,-24.31
+human_0018,Human Voice,common_voice,e6ee41fbcd677ad50da672417b096426,"My ideal vacation is to Edinburgh, Scotland.",5.4,32000,mp3,CC-0,spontaneous-speech-en-63005.mp3,ok,ok,0.0,-24.33
+human_0019,Human Voice,common_voice,e6ee41fbcd677ad50da672417b096426,I prefer the indoors because I don't get bit by bugs there.,6.48,32000,mp3,CC-0,spontaneous-speech-en-63006.mp3,ok,ok,0.0,-21.65
+human_0020,Human Voice,common_voice,e6ee41fbcd677ad50da672417b096426,"Currently, our government has strong welfare programs.",5.4,32000,mp3,CC-0,spontaneous-speech-en-63007.mp3,ok,ok,0.0,-20.0
+human_0021,Human Voice,common_voice,e304be4e751c28349e09297e31059d75,We really don't even though we should.,3.312,32000,mp3,CC-0,spontaneous-speech-en-63011.mp3,ok,ok,0.0,-25.03
+human_0022,Human Voice,common_voice,83548f22800fdaba3ac2bebe7b916d5f,"No, I don't like to work.",4.32,32000,mp3,CC-0,spontaneous-speech-en-63071.mp3,ok,ok,1e-05,-18.16
+human_0023,Human Voice,common_voice,83548f22800fdaba3ac2bebe7b916d5f,I'd like to watch Seinfeld all day.,6.66,32000,mp3,CC-0,spontaneous-speech-en-63072.mp3,ok,ok,4e-05,-19.37
+human_0024,Human Voice,common_voice,83548f22800fdaba3ac2bebe7b916d5f,The clouds here are white and puffy like cotton balls.,5.976,32000,mp3,CC-0,spontaneous-speech-en-63073.mp3,ok,ok,1e-05,-17.32
+human_0025,Human Voice,common_voice,83548f22800fdaba3ac2bebe7b916d5f,"Dogs, cats, birds, elephants, giraffes, and, uh, crocodiles.",7.92,32000,mp3,CC-0,spontaneous-speech-en-63074.mp3,ok,ok,0.0,-15.96
+human_0026,Human Voice,common_voice,83548f22800fdaba3ac2bebe7b916d5f,"Yes, I drive a vehicle.",3.456,32000,mp3,CC-0,spontaneous-speech-en-63075.mp3,ok,ok,2e-05,-17.54
+human_0027,Human Voice,common_voice,51c320e4e7b185e51ca7169c82f48def,George Strait: a country western singer.,5.4,32000,mp3,CC-0,spontaneous-speech-en-63109.mp3,ok,ok,0.00015,-19.25
+human_0028,Human Voice,common_voice,51c320e4e7b185e51ca7169c82f48def,"Not anymore, I'm seventy-one.",5.868,32000,mp3,CC-0,spontaneous-speech-en-63110.mp3,ok,ok,0.00516,-14.55
+human_0029,Human Voice,common_voice,51c320e4e7b185e51ca7169c82f48def,"Every day, many times a day",4.752,32000,mp3,CC-0,spontaneous-speech-en-63115.mp3,ok,ok,0.00145,-16.51
+human_0030,Human Voice,common_voice,51c320e4e7b185e51ca7169c82f48def,I exercise five days a week.,6.696,32000,mp3,CC-0,spontaneous-speech-en-63122.mp3,ok,ok,0.00085,-17.86
+human_0031,Human Voice,common_voice,51c320e4e7b185e51ca7169c82f48def,Oh just with a friend and no worries.,4.896,32000,mp3,CC-0,spontaneous-speech-en-63125.mp3,ok,ok,0.0052,-13.66
+human_0032,Human Voice,common_voice,51fd01b30b65f7d84e6bf4615fdf9e39,I attempt to not mark my birthday.,3.456,32000,mp3,CC-0,spontaneous-speech-en-63130.mp3,ok,ok,0.0,-18.86
+human_0033,Human Voice,common_voice,51fd01b30b65f7d84e6bf4615fdf9e39,"When I look upward into the air, that's the colour I see.",3.78,32000,mp3,CC-0,spontaneous-speech-en-63131.mp3,ok,ok,0.0,-16.62
+human_0034,Human Voice,common_voice,38efea0c934e0a088c00a11ad29f8196,"A city break with visits to museums, and things like that.",5.76,32000,mp3,CC-0,spontaneous-speech-en-63142.mp3,ok,ok,0.0,-29.67
+human_0035,Human Voice,common_voice,38efea0c934e0a088c00a11ad29f8196,"Obesity, lack of exercise, aging population.",5.4,32000,mp3,CC-0,spontaneous-speech-en-63143.mp3,ok,ok,0.0,-28.97
+human_0036,Human Voice,common_voice,38efea0c934e0a088c00a11ad29f8196,"At polling stations, l- local to where they live.",3.78,32000,mp3,CC-0,spontaneous-speech-en-63146.mp3,ok,ok,0.0,-29.88
+human_0037,Human Voice,common_voice,38efea0c934e0a088c00a11ad29f8196,"I try to eat well and take some exercise, but I don't always manage to do so.",6.876,32000,mp3,CC-0,spontaneous-speech-en-63147.mp3,ok,ok,0.0,-30.19
+human_0038,Human Voice,common_voice,38efea0c934e0a088c00a11ad29f8196,"I go shopping, and I go to matinees at the theater and the cinema.",5.076,32000,mp3,CC-0,spontaneous-speech-en-63148.mp3,ok,ok,0.0,-27.95
+human_0039,Human Voice,common_voice,0f131cbc0b37feeafdd6823c2eda1556,I go for a walk at the beach.,5.076,32000,mp3,CC-0,spontaneous-speech-en-63172.mp3,ok,ok,0.0,-29.75
+human_0040,Human Voice,common_voice,0f131cbc0b37feeafdd6823c2eda1556,It is dark. Find a black.,3.096,32000,mp3,CC-0,spontaneous-speech-en-63173.mp3,ok,ok,0.0,-28.13
+human_0041,Human Voice,common_voice,3915c32c52a18d5c3df0985a601f0787,"I use my mobile phone every day, every hour of every day.",7.344,32000,mp3,CC-0,spontaneous-speech-en-63174.mp3,ok,ok,0.0,-25.87
+human_0042,Human Voice,common_voice,5a4215ae36ee32179d5877ae85784f15,"Uhm, I think that it's fun to watch volleyball and football",5.58,32000,mp3,CC-0,spontaneous-speech-en-63181.mp3,ok,ok,0.0,-19.29
+human_0043,Human Voice,common_voice,61ee76ebf9026eadfab07f4f4d7b27a0,My dad pays for my phone.,2.628,32000,mp3,CC-0,spontaneous-speech-en-63263.mp3,ok,ok,0.0,-23.85
+human_0044,Human Voice,common_voice,61ee76ebf9026eadfab07f4f4d7b27a0,I love ice cream.,3.744,32000,mp3,CC-0,spontaneous-speech-en-63265.mp3,ok,ok,0.00022,-22.41
+human_0045,Human Voice,common_voice,61ee76ebf9026eadfab07f4f4d7b27a0,I like using online banking. It's a good way to pay my bills.,6.192,32000,mp3,CC-0,spontaneous-speech-en-63271.mp3,ok,ok,0.0,-25.54
+human_0046,Human Voice,common_voice,61ee76ebf9026eadfab07f4f4d7b27a0,Sometimes I like my work. Sometimes I don't.,4.968,32000,mp3,CC-0,spontaneous-speech-en-63272.mp3,ok,ok,0.0,-24.46
+human_0047,Human Voice,common_voice,61ee76ebf9026eadfab07f4f4d7b27a0,I wish we had more doctors and more nurse practitioners.,7.524,32000,mp3,CC-0,spontaneous-speech-en-63274.mp3,ok,ok,0.00018,-23.02
+human_0048,Human Voice,common_voice,439f90b7555abbc9f5133c832ba290e0,What is your favorite animal?,2.736,32000,mp3,CC-0,spontaneous-speech-en-63404.mp3,ok,ok,0.0,-19.81
+human_0049,Human Voice,common_voice,439f90b7555abbc9f5133c832ba290e0,How have payments changed in your country over the last five years?,4.86,32000,mp3,CC-0,spontaneous-speech-en-63405.mp3,ok,ok,0.0,-23.84
+human_0050,Human Voice,common_voice,439f90b7555abbc9f5133c832ba290e0,What food do you like most?,2.844,32000,mp3,CC-0,spontaneous-speech-en-63406.mp3,ok,ok,0.0,-22.56
+human_0051,Human Voice,common_voice,439f90b7555abbc9f5133c832ba290e0,What health concerns are pressing in your country?,3.636,32000,mp3,CC-0,spontaneous-speech-en-63407.mp3,ok,ok,0.0,-21.4
+human_0052,Human Voice,common_voice,439f90b7555abbc9f5133c832ba290e0,"Describe some foods, that are healthy and nourishing.",3.996,32000,mp3,CC-0,spontaneous-speech-en-63408.mp3,ok,ok,0.0,-22.51
+human_0053,Human Voice,common_voice,9d7430380580e993f1366026f8e915fa,"That's a really great question, thank you very much. I don't.",6.876,32000,mp3,CC-0,spontaneous-speech-en-63550.mp3,ok,ok,0.0,-22.89
+human_0054,Human Voice,common_voice,9d7430380580e993f1366026f8e915fa,"Because there's no light up there, it's actually black.",7.56,32000,mp3,CC-0,spontaneous-speech-en-63563.mp3,ok,ok,0.0,-26.2
+human_0055,Human Voice,common_voice,9d7430380580e993f1366026f8e915fa,Can I see your ankles?,3.168,32000,mp3,CC-0,spontaneous-speech-en-63566.mp3,ok,ok,0.0,-22.34
+human_0056,Human Voice,common_voice,9d7430380580e993f1366026f8e915fa,"Peoples are shit by default. But if you're nice to them, they might be nice to you, too.",7.776,32000,mp3,CC-0,spontaneous-speech-en-63568.mp3,ok,ok,0.0,-24.37
+human_0057,Human Voice,common_voice,9d7430380580e993f1366026f8e915fa,"I don't like swimming. That-- I mean, I cannot swim.",7.128,32000,mp3,CC-0,spontaneous-speech-en-63569.mp3,ok,ok,0.0,-23.62
+human_0058,Human Voice,common_voice,61060e105c89f773df2dde2d9d691fd8,Hello.,3.276,32000,mp3,CC-0,spontaneous-speech-en-63728.mp3,ok,ok,0.0,-27.66
+human_0059,Human Voice,common_voice,6023166adb9d1b9c5baa6d3bc11d0e6e,Treat others the way I would like to be treated.,6.408,32000,mp3,CC-0,spontaneous-speech-en-66667.mp3,ok,ok,0.0,-22.68
+human_0060,Human Voice,common_voice,6023166adb9d1b9c5baa6d3bc11d0e6e,I guess it would be as far as it is from the earth to heaven.,5.4,32000,mp3,CC-0,spontaneous-speech-en-66674.mp3,ok,ok,0.0,-21.18
+human_0061,Human Voice,common_voice,38ed75d554647d89ce37850e24620ca5,What do you want to do with your next day off?,6.3,32000,mp3,CC-0,spontaneous-speech-en-66715.mp3,ok,ok,0.0,-23.95
+human_0062,Human Voice,common_voice,38ed75d554647d89ce37850e24620ca5,What do you think of school tests for young children?,5.976,32000,mp3,CC-0,spontaneous-speech-en-66716.mp3,ok,ok,0.00059,-23.25
+human_0063,Human Voice,common_voice,38ed75d554647d89ce37850e24620ca5,Does your family have a strict budget?,4.86,32000,mp3,CC-0,spontaneous-speech-en-66717.mp3,ok,ok,9e-05,-22.35
+human_0064,Human Voice,common_voice,38ed75d554647d89ce37850e24620ca5,What local artist or craftsperson do you admire?,6.84,32000,mp3,CC-0,spontaneous-speech-en-66718.mp3,ok,ok,0.0,-24.47
+human_0065,Human Voice,common_voice,38ed75d554647d89ce37850e24620ca5,"In your culture, who takes care of people who are dying?",6.912,32000,mp3,CC-0,spontaneous-speech-en-66720.mp3,ok,ok,0.0,-25.03
+human_0066,Human Voice,common_voice,941f3ad4db390ebfdf06810ea2467b5d,"Personally, my favorite musician is Paramore.",4.788,32000,mp3,CC-0,spontaneous-speech-en-66798.mp3,ok,ok,0.0,-22.56
+human_0067,Human Voice,common_voice,f16b681d988e9b5fa7502d2dbaaf98ef,"It's to ensure that communities have the best interests being answered, too!",7.38,32000,mp3,CC-0,spontaneous-speech-en-66848.mp3,ok,ok,0.0,-22.91
+human_0068,Human Voice,common_voice,344f7d3512fe85fe9752d9c80a35078a,To keep my house clean.,3.816,32000,mp3,CC-0,spontaneous-speech-en-67186.mp3,ok,ok,0.0,-25.84
+human_0069,Human Voice,common_voice,b8fe36435fa5b55488d2418f2af4d122,One of the deepest desires of my heart is that I could just tell Alexa to do the dishes.,7.848,32000,mp3,CC-0,spontaneous-speech-en-67239.mp3,ok,ok,0.0,-22.44
+human_0070,Human Voice,common_voice,35a1a673d801e10a57fe076b39b96809,"No, I don't know this game.",3.636,32000,mp3,CC-0,spontaneous-speech-en-67482.mp3,ok,ok,0.0,-23.99
+human_0071,Human Voice,common_voice,35a1a673d801e10a57fe076b39b96809,"I think that, uh, this is a strange interview question.",5.94,32000,mp3,CC-0,spontaneous-speech-en-67485.mp3,ok,ok,0.0,-23.01
+human_0072,Human Voice,common_voice,35a1a673d801e10a57fe076b39b96809,"I know Sun for example. Sun is a pretty good star, I like Sun.",7.236,32000,mp3,CC-0,spontaneous-speech-en-67486.mp3,ok,ok,0.0,-27.5
+human_0073,Human Voice,common_voice,8a7cb416c5fb4a390df38fd8288671ad,I love both cats and dogs.,5.544,32000,mp3,CC-0,spontaneous-speech-en-67561.mp3,ok,ok,0.0,-24.49
+human_0074,Human Voice,common_voice,8ebf9d113899ba43e968563a176c7cfd,What is your favorite color?,3.348,32000,mp3,CC-0,spontaneous-speech-en-67565.mp3,ok,ok,0.0,-32.19
+human_0075,Human Voice,common_voice,f1e5de64a5f1c19db0e91c8dcebc6d85,The weather's definitely gotten hotter over the last ten years,5.364,32000,mp3,CC-0,spontaneous-speech-en-67579.mp3,ok,ok,0.0,-20.84
+human_0076,Human Voice,common_voice,f1e5de64a5f1c19db0e91c8dcebc6d85,My parents live upstairs from me.,3.456,32000,mp3,CC-0,spontaneous-speech-en-67580.mp3,ok,ok,2e-05,-20.18
+human_0077,Human Voice,common_voice,f1e5de64a5f1c19db0e91c8dcebc6d85,"I made something that appeared on Wikipedia, that's a great personal success.",7.02,32000,mp3,CC-0,spontaneous-speech-en-67581.mp3,ok,ok,0.0,-23.88
+human_0078,Human Voice,common_voice,f1e5de64a5f1c19db0e91c8dcebc6d85,I like bardcore classical music.,4.356,32000,mp3,CC-0,spontaneous-speech-en-67582.mp3,ok,ok,1e-05,-21.56
+human_0079,Human Voice,common_voice,f1e5de64a5f1c19db0e91c8dcebc6d85,I've stayed in my house for two months.,3.564,32000,mp3,CC-0,spontaneous-speech-en-67584.mp3,ok,ok,2e-05,-21.2
+human_0080,Human Voice,common_voice,854c9d8833024ba167da9a92af49e015,I pray for them.,6.876,32000,mp3,CC-0,spontaneous-speech-en-67597.mp3,ok,ok,1e-05,-24.58
+human_0081,Human Voice,common_voice,f1820b0653f4ede36357c8868fdc068b,It's probably The Weirdstone of Brisingamen by Alan Garner.,7.668,32000,mp3,CC-0,spontaneous-speech-en-67598.mp3,ok,ok,0.0,-21.82
+human_0082,Human Voice,common_voice,f1820b0653f4ede36357c8868fdc068b,"I don't think I have one, I honestly don't think I can think of one.",5.04,32000,mp3,CC-0,spontaneous-speech-en-67603.mp3,ok,ok,0.0,-23.03
+human_0083,Human Voice,common_voice,ec56369c3fbbdbbd1d043914578add2d,"No, I have never taken part in a demonstration.",4.896,32000,mp3,CC-0,spontaneous-speech-en-67615.mp3,ok,ok,0.0,-19.4
+human_0084,Human Voice,common_voice,ec56369c3fbbdbbd1d043914578add2d,I don't know if I have a favorite present.,4.068,32000,mp3,CC-0,spontaneous-speech-en-67616.mp3,ok,ok,0.0,-20.01
+human_0085,Human Voice,common_voice,ec56369c3fbbdbbd1d043914578add2d,The last big trip was to the United States.,4.896,32000,mp3,CC-0,spontaneous-speech-en-67617.mp3,ok,ok,0.0,-22.32
+human_0086,Human Voice,common_voice,aab7af0b1ef712ab7dec80759b804280,"Yes, I drive a little Hyundai and I really like it. It's a hybrid and gets great gas mileage.",7.956,32000,mp3,CC-0,spontaneous-speech-en-67620.mp3,ok,ok,0.0,-22.81
+human_0087,Human Voice,common_voice,0ecc43183e08e9a3e8ec362196614fb0,And squash.,2.34,32000,mp3,CC-0,spontaneous-speech-en-67622.mp3,ok,ok,0.0,-23.08
+human_0088,Human Voice,common_voice,174bc680deb78977a9e3ad2225627d6f,I Like to play Scrabble and Gin Rummy.,3.096,32000,mp3,CC-0,spontaneous-speech-en-67626.mp3,ok,ok,0.0,-27.91
+human_0089,Human Voice,common_voice,4f3abb26a792c162bdb8a7bbfbb16cce,"I've always enjoyed studying and working with computers, in school and out of school.",6.552,32000,mp3,CC-0,spontaneous-speech-en-67685.mp3,ok,ok,0.0,-20.65
+human_0090,Human Voice,common_voice,3501988b79d8d0b24d82a26928b29297,I like Thanksgiving cuz I get to eat.,3.348,32000,mp3,CC-0,spontaneous-speech-en-67710.mp3,ok,ok,0.0,-27.83
+human_0091,Human Voice,common_voice,3501988b79d8d0b24d82a26928b29297,The father of the child takes care of the mother.,3.636,32000,mp3,CC-0,spontaneous-speech-en-67711.mp3,ok,ok,0.0,-25.51
+human_0092,Human Voice,common_voice,76c1a6da603b21692f72eaaf808da14a,"Red lorry, yellow lorry; red lorry, yellow lorry; red lorry, yellow lorry.",6.336,32000,mp3,CC-0,spontaneous-speech-en-67865.mp3,ok,ok,0.0,-25.6
+human_0093,Human Voice,common_voice,2d609956f5ece13251abca49a85359f8,A passport is required in some circumstances.,6.444,32000,mp3,CC-0,spontaneous-speech-en-67871.mp3,ok,ok,0.00134,-18.6
+human_0094,Human Voice,common_voice,8a7cb416c5fb4a390df38fd8288671ad,"Unfortunately, I don't have time to play video games.",5.76,32000,mp3,CC-0,spontaneous-speech-en-67892.mp3,ok,ok,0.00457,-16.16
+human_0095,Human Voice,common_voice,8a7cb416c5fb4a390df38fd8288671ad,This is a strange question.,4.86,32000,mp3,CC-0,spontaneous-speech-en-67894.mp3,ok,ok,0.0,-24.96
+human_0096,Human Voice,common_voice,4edaa220f83b835e99564c23bae8095b,Yesterday I saw a Bengal cat while walking home.,6.516,32000,mp3,CC-0,spontaneous-speech-en-6815.mp3,ok,ok,0.0,-30.08
+human_0097,Human Voice,common_voice,4edaa220f83b835e99564c23bae8095b,I use my mobile phone everyday for both work and personal reasons,6.228,32000,mp3,CC-0,spontaneous-speech-en-6821.mp3,ok,ok,0.0,-30.47
+human_0098,Human Voice,common_voice,dafefaec2770142058983e5004c0136d,"I would like to learn how to play basketball, I think it's a really fun sport and I would really love to participate.",7.776,32000,mp3,CC-0,spontaneous-speech-en-68224.mp3,ok,ok,0.0,-26.69
+human_0099,Human Voice,common_voice,dafefaec2770142058983e5004c0136d,"... you just mix wheat with water and, um, bake it.",6.156,32000,mp3,CC-0,spontaneous-speech-en-68232.mp3,ok,ok,0.0,-25.7
+human_0100,Human Voice,common_voice,dafefaec2770142058983e5004c0136d,My exams are coming up and I definitely have to study. Let's hope for the best.,6.48,32000,mp3,CC-0,spontaneous-speech-en-68236.mp3,ok,ok,0.0,-25.56
+human_0101,Human Voice,common_voice,ab6082ee9ca6aeab5e10631a7c05682c,"I play a little bit of guitar here and there. And, uh, I used to play saxophone when I was in middle school.",7.056,32000,mp3,CC-0,spontaneous-speech-en-68752.mp3,ok,ok,0.0,-42.41
+human_0102,Human Voice,common_voice,ab6082ee9ca6aeab5e10631a7c05682c,"More recently I've been going to Sprouts cuz it's walking distance, but there's also a Trader Joe's nearby that's pretty good.",6.66,32000,mp3,CC-0,spontaneous-speech-en-68753.mp3,ok,ok,0.0,-47.32
+human_0103,Human Voice,common_voice,0ed1606131267e5e7a978803f68a6ae6,When I was six or seven years old.,7.02,32000,mp3,CC-0,spontaneous-speech-en-70636.mp3,ok,ok,0.00873,-12.47
+human_0108,Human Voice,common_voice,f68b6c855b38cd85927444c0376e5d4c,She sells sea shells by the sea shore.,4.68,32000,mp3,CC-0,spontaneous-speech-en-70752.mp3,ok,ok,0.0,-23.56
+human_0109,Human Voice,common_voice,f68b6c855b38cd85927444c0376e5d4c,Children should treat their parents with respect.,4.932,32000,mp3,CC-0,spontaneous-speech-en-70754.mp3,ok,ok,0.0,-25.4
+human_0110,Human Voice,common_voice,174bc680deb78977a9e3ad2225627d6f,"My maternal grandmother taught me to play Gin Rummy, and we used to play it a lot together.",7.056,32000,mp3,CC-0,spontaneous-speech-en-70869.mp3,ok,ok,0.0,-22.45
+human_0111,Human Voice,common_voice,174bc680deb78977a9e3ad2225627d6f,I don't want any cats.,2.448,32000,mp3,CC-0,spontaneous-speech-en-70874.mp3,ok,ok,0.0,-21.21
+human_0112,Human Voice,common_voice,174bc680deb78977a9e3ad2225627d6f,"I like both a warm bath and a warm bed. But, the latter is safer to fall asleep in.",7.38,32000,mp3,CC-0,spontaneous-speech-en-70880.mp3,ok,ok,0.0,-20.68
+human_0113,Human Voice,common_voice,174bc680deb78977a9e3ad2225627d6f,I'd love to be able to fly.,3.348,32000,mp3,CC-0,spontaneous-speech-en-70881.mp3,ok,ok,0.0,-21.32
+human_0114,Human Voice,common_voice,38eff31aebdc617a3bf4bd605cf07865,"I plan to go to work, and then come home and play some video games.",5.436,32000,mp3,CC-0,spontaneous-speech-en-71046.mp3,ok,ok,0.0,-24.05
+human_0115,Human Voice,common_voice,38eff31aebdc617a3bf4bd605cf07865,I've seen a lot of dandelions and some just plain bushes.,5.292,32000,mp3,CC-0,spontaneous-speech-en-71047.mp3,ok,ok,0.00012,-21.27
+human_0116,Human Voice,common_voice,06c891bc93af0e0be46694c59a0225ba,I go to the doctor by car.,3.888,32000,mp3,CC-0,spontaneous-speech-en-71057.mp3,ok,ok,0.0,-28.94
+human_0117,Human Voice,common_voice,49106215bda3078e7e0fcd4602fa0ed5,Somewhere in the skies.,2.592,32000,mp3,CC-0,spontaneous-speech-en-71121.mp3,ok,ok,0.0,-22.43
+human_0118,Human Voice,common_voice,49106215bda3078e7e0fcd4602fa0ed5,I like Christmas because of the festivities associated with it. It's just so much fun to get all those gifts.,6.3,32000,mp3,CC-0,spontaneous-speech-en-71122.mp3,ok,ok,0.0,-24.54
+human_0119,Human Voice,common_voice,49106215bda3078e7e0fcd4602fa0ed5,"I lie in bed, read books. I love reading, so much fun.",5.328,32000,mp3,CC-0,spontaneous-speech-en-71123.mp3,ok,ok,0.0,-24.25
+human_0120,Human Voice,common_voice,49106215bda3078e7e0fcd4602fa0ed5,"Yes, I like them very much.",3.276,32000,mp3,CC-0,spontaneous-speech-en-71124.mp3,ok,ok,0.0,-18.04
+human_0121,Human Voice,common_voice,49106215bda3078e7e0fcd4602fa0ed5,They let me have sex with them.,2.7,32000,mp3,CC-0,spontaneous-speech-en-71125.mp3,ok,ok,0.0,-17.67
+human_0122,Human Voice,common_voice,c018b29844a6aeb8bedfc880570dfb83,How far do you live from your parents? I live in another country.,5.796,32000,mp3,CC-0,spontaneous-speech-en-71246.mp3,ok,ok,0.0,-26.67
+human_0123,Human Voice,common_voice,31d03f892dd6a1561a0dfe0193364c64,It's currently eleven fifty one AM on Sunday morning.,6.444,32000,mp3,CC-0,spontaneous-speech-en-71275.mp3,ok,ok,0.0,-24.79
+human_0124,Human Voice,common_voice,2b0389721555c15e8081294077cfd211,It's somewhat hot outside.,4.644,32000,mp3,CC-0,spontaneous-speech-en-71279.mp3,ok,ok,0.0,-25.75
+human_0125,Human Voice,common_voice,2b0389721555c15e8081294077cfd211,"I, personally, like to save money and not spend it.",5.076,32000,mp3,CC-0,spontaneous-speech-en-71282.mp3,ok,ok,0.0,-25.17
+human_0126,Human Voice,common_voice,2b0389721555c15e8081294077cfd211,Children should treat their parents with the utmost respect.,6.876,32000,mp3,CC-0,spontaneous-speech-en-71284.mp3,ok,ok,0.0,-26.27
+human_0127,Human Voice,common_voice,2b0389721555c15e8081294077cfd211,"No, I can't sing or play music. Uh, I've always wanted to play instruments, but I never ended up doing it.",7.776,32000,mp3,CC-0,spontaneous-speech-en-71288.mp3,ok,ok,0.0,-23.18
+human_0128,Human Voice,common_voice,2b0389721555c15e8081294077cfd211,"One good quality about myself is that I really like to help people, and help those in need.",5.688,32000,mp3,CC-0,spontaneous-speech-en-71292.mp3,ok,ok,0.0,-25.37
+human_0129,Human Voice,common_voice,23e8a859370f15b2bd5d1e10b0b66df2,What is your favorite book?,2.088,32000,mp3,CC-0,spontaneous-speech-en-71294.mp3,ok,ok,0.0,-18.08
+human_0130,Human Voice,common_voice,30d4314dd0e12b91bf34cf24a6298f55,"What annoys me? Ah, bigots annoy me.",4.896,32000,mp3,CC-0,spontaneous-speech-en-71301.mp3,ok,ok,0.0,-26.82
+human_0131,Human Voice,common_voice,30d4314dd0e12b91bf34cf24a6298f55,I wanna learn how to find any kind of information. No matter where it's hidden.,7.74,32000,mp3,CC-0,spontaneous-speech-en-71303.mp3,ok,ok,0.0,-24.74
+human_0132,Human Voice,common_voice,30d4314dd0e12b91bf34cf24a6298f55,"Am I good at growing plants? Well, I killed a cactus once.",5.616,32000,mp3,CC-0,spontaneous-speech-en-71311.mp3,ok,ok,0.0,-27.26
+human_0133,Human Voice,common_voice,d6c268ad8b33265c44d68a8b1526057f,How do you handle someone staring at you?,4.968,32000,mp3,CC-0,spontaneous-speech-en-71500.mp3,ok,ok,0.0,-25.93
+human_0134,Human Voice,common_voice,d6c268ad8b33265c44d68a8b1526057f,What's your favorite joke?,2.448,32000,mp3,CC-0,spontaneous-speech-en-71501.mp3,ok,ok,0.0,-27.6
+human_0135,Human Voice,common_voice,d6c268ad8b33265c44d68a8b1526057f,Is it important to be unique?,3.96,32000,mp3,CC-0,spontaneous-speech-en-71505.mp3,ok,ok,0.0,-26.68
+human_0136,Human Voice,common_voice,d6c268ad8b33265c44d68a8b1526057f,How many hand- left... handler... people do you neek- know?,6.48,32000,mp3,CC-0,spontaneous-speech-en-71506.mp3,ok,ok,0.0,-26.47
+human_0137,Human Voice,common_voice,f738fb7cd6863c80564853a6e00a1ca0,Have you ever taken part in a demonstration?,6.84,32000,mp3,CC-0,spontaneous-speech-en-71507.mp3,ok,ok,3e-05,-17.71
+human_0138,Human Voice,common_voice,f738fb7cd6863c80564853a6e00a1ca0,What technology do you worry about?,5.076,32000,mp3,CC-0,spontaneous-speech-en-71508.mp3,ok,ok,4e-05,-16.77
+human_0139,Human Voice,common_voice,f738fb7cd6863c80564853a6e00a1ca0,Do you like to work?,3.924,32000,mp3,CC-0,spontaneous-speech-en-71509.mp3,ok,ok,0.0,-15.6
+human_0140,Human Voice,common_voice,f738fb7cd6863c80564853a6e00a1ca0,Do you like children?,3.924,32000,mp3,CC-0,spontaneous-speech-en-71510.mp3,ok,ok,0.0,-16.06
+human_0141,Human Voice,common_voice,f738fb7cd6863c80564853a6e00a1ca0,Is there a a place that is sacred or special to you or your family?,7.38,32000,mp3,CC-0,spontaneous-speech-en-71511.mp3,ok,ok,5e-05,-17.96
+human_0142,Human Voice,common_voice,1deefd1ccc2ff29e32e9c5b3c39bad97,Which holidays do you celebrate in the spring? My birthday.,5.868,32000,mp3,CC-0,spontaneous-speech-en-71556.mp3,ok,ok,1e-05,-18.18
+human_0143,Human Voice,common_voice,b2a2f0b846c4d8b3980a687f5decc94f,What color do you like?,2.916,32000,mp3,CC-0,spontaneous-speech-en-71663.mp3,ok,ok,0.0,-34.2
+human_0144,Human Voice,common_voice,b2a2f0b846c4d8b3980a687f5decc94f,Who do you love the most?,3.528,32000,mp3,CC-0,spontaneous-speech-en-71665.mp3,ok,ok,0.0,-34.94
+human_0145,Human Voice,common_voice,b2a2f0b846c4d8b3980a687f5decc94f,What are you proud of?,3.6,32000,mp3,CC-0,spontaneous-speech-en-71668.mp3,ok,ok,0.0,-37.04
+human_0146,Human Voice,common_voice,b2a2f0b846c4d8b3980a687f5decc94f,I am good at swimming.,2.988,32000,mp3,CC-0,spontaneous-speech-en-71670.mp3,ok,ok,0.0,-37.05
+human_0147,Human Voice,common_voice,b2a2f0b846c4d8b3980a687f5decc94f,What is your purpose in life?,3.708,32000,mp3,CC-0,spontaneous-speech-en-71671.mp3,ok,ok,0.0,-39.29
+human_0149,Human Voice,common_voice,7890d7dd81af361ebbff7108aec1e893,More often than I'm willing to admit.,4.788,32000,mp3,CC-0,spontaneous-speech-en-71758.mp3,ok,ok,0.0,-17.23
+human_0150,Human Voice,common_voice,527eb61313ad282cfe2d5ec7653bf6af,I had a random meal on top of one of the Swiss Alps.,7.74,32000,mp3,CC-0,spontaneous-speech-en-71791.mp3,ok,ok,0.0,-23.12
+human_0151,Human Voice,common_voice,527eb61313ad282cfe2d5ec7653bf6af,Talking to the girls.,3.996,32000,mp3,CC-0,spontaneous-speech-en-71792.mp3,ok,ok,0.0,-23.72
+human_0152,Human Voice,common_voice,527eb61313ad282cfe2d5ec7653bf6af,"Toronto, Ontario, Canada.",3.996,32000,mp3,CC-0,spontaneous-speech-en-71793.mp3,ok,ok,0.0,-26.16
+human_0153,Human Voice,common_voice,0c54fe14633ff78d6ec22782daeee316,I like listen to the samba.,4.176,32000,mp3,CC-0,spontaneous-speech-en-71818.mp3,ok,ok,0.0,-20.96
+human_0154,Human Voice,common_voice,6352f66da67a54e2ddbc9e025a602dcf,It is currently nine fifty seven p.m.,7.812,32000,mp3,CC-0,spontaneous-speech-en-71823.mp3,ok,ok,0.0,-28.3
+human_0155,Human Voice,common_voice,a41fb1b7066758bea3047a27a2ff9a79,I wish I could fly.,3.312,32000,mp3,CC-0,spontaneous-speech-en-71965.mp3,ok,ok,0.0006,-18.89
+human_0156,Human Voice,common_voice,83433961a896e13fe5146c4733806144,Where do you buy clothes?,2.628,32000,mp3,CC-0,spontaneous-speech-en-71967.mp3,ok,ok,0.0,-26.51
+human_0157,Human Voice,common_voice,090ba6517c75de057eb061d816194527,keep up the animals,3.456,32000,mp3,CC-0,spontaneous-speech-en-72047.mp3,ok,ok,0.0,-23.3
+human_0158,Human Voice,common_voice,090ba6517c75de057eb061d816194527,Not sure. Good guy overall I guess.,5.868,32000,mp3,CC-0,spontaneous-speech-en-72048.mp3,ok,ok,0.0,-22.94
+human_0159,Human Voice,common_voice,090ba6517c75de057eb061d816194527,"Pizza, hamburgers, french fries... what have you.",7.56,32000,mp3,CC-0,spontaneous-speech-en-72049.mp3,ok,ok,0.0,-20.53
+human_0160,Human Voice,common_voice,090ba6517c75de057eb061d816194527,depends on the adult money is usually ok,7.92,32000,mp3,CC-0,spontaneous-speech-en-72052.mp3,ok,ok,0.0,-20.67
+human_0161,Human Voice,common_voice,090ba6517c75de057eb061d816194527,You have a big dick.,3.06,32000,mp3,CC-0,spontaneous-speech-en-72057.mp3,ok,ok,0.0,-28.85
+human_0162,Human Voice,common_voice,1f9507ac1125aa4de2ed8cb134515edb,I celebrate the Fourth of July and Labor Day.,5.148,32000,mp3,CC-0,spontaneous-speech-en-72095.mp3,ok,ok,0.0,-24.48
+human_0163,Human Voice,common_voice,1f9507ac1125aa4de2ed8cb134515edb,I wish I exercised more.,3.636,32000,mp3,CC-0,spontaneous-speech-en-72096.mp3,ok,ok,0.0,-26.49
+human_0164,Human Voice,common_voice,e9110e8bfc8072eb38c0a12ac7d3247c,Why there are so many people on the streets?,3.276,32000,mp3,CC-0,spontaneous-speech-en-72105.mp3,ok,ok,0.0,-30.06
+human_0165,Human Voice,common_voice,cd0742b4e8ed9410f0ea5e8069bc8a07,Are you good at swimming?,3.996,32000,mp3,CC-0,spontaneous-speech-en-72161.mp3,ok,ok,0.0,-20.37
+human_0166,Human Voice,common_voice,e9110e8bfc8072eb38c0a12ac7d3247c,"Of course, I'm ready it and everything, but...firstly, please...give me my celery.",6.876,32000,mp3,CC-0,spontaneous-speech-en-72192.mp3,ok,ok,0.0,-17.54
+human_0167,Human Voice,common_voice,cf0d94149d14273ea1530a18693b8788,"Yes, I like traveling.",5.868,32000,mp3,CC-0,spontaneous-speech-en-72295.mp3,ok,ok,0.0,-22.17
+human_0168,Human Voice,common_voice,370840f298f934e4041718ed330ab412,"No, I don't have pets",4.86,32000,mp3,CC-0,spontaneous-speech-en-72307.mp3,ok,ok,0.0,-20.28
+human_0169,Human Voice,common_voice,dd3349dde79231489d6a517760406418,It's raining.,3.42,32000,mp3,CC-0,spontaneous-speech-en-72353.mp3,ok,ok,0.0,-22.38
+human_0170,Human Voice,common_voice,dd3349dde79231489d6a517760406418,"No, it's top secret.",5.76,32000,mp3,CC-0,spontaneous-speech-en-72359.mp3,ok,ok,0.0,-28.46
+human_0171,Human Voice,common_voice,dd3349dde79231489d6a517760406418,I have no idea,3.816,32000,mp3,CC-0,spontaneous-speech-en-72365.mp3,ok,ok,0.0,-21.56
+human_0172,Human Voice,common_voice,dd3349dde79231489d6a517760406418,Egypt,6.156,32000,mp3,CC-0,spontaneous-speech-en-72371.mp3,ok,ok,0.0,-32.41
+human_0173,Human Voice,common_voice,dd3349dde79231489d6a517760406418,Dobiću,5.4,32000,mp3,CC-0,spontaneous-speech-en-72373.mp3,ok,ok,0.0,-31.22
+human_0174,Human Voice,common_voice,dba9cf82de7062b319f4fc2efa1c66b8,What color is the sky right now?,2.628,32000,mp3,CC-0,spontaneous-speech-en-72942.mp3,ok,ok,0.0,-24.05
+human_0175,Human Voice,common_voice,dba9cf82de7062b319f4fc2efa1c66b8,What's your favorite holiday and why?,3.168,32000,mp3,CC-0,spontaneous-speech-en-72943.mp3,ok,ok,0.0,-18.87
+human_0176,Human Voice,common_voice,dba9cf82de7062b319f4fc2efa1c66b8,Describe a historical event you learned about in school.,4.968,32000,mp3,CC-0,spontaneous-speech-en-72944.mp3,ok,ok,0.0,-15.1
+human_0177,Human Voice,common_voice,dba9cf82de7062b319f4fc2efa1c66b8,I've never taken part in a demonstration.,3.78,32000,mp3,CC-0,spontaneous-speech-en-72945.mp3,ok,ok,0.0,-17.37
+human_0178,Human Voice,common_voice,dba9cf82de7062b319f4fc2efa1c66b8,Describe a board game video game recording that you have played,5.58,32000,mp3,CC-0,spontaneous-speech-en-72947.mp3,ok,ok,0.0,-15.58
+human_0179,Human Voice,common_voice,e9110e8bfc8072eb38c0a12ac7d3247c,The weather today was uh...really sunny and hot.,7.74,32000,mp3,CC-0,spontaneous-speech-en-73086.mp3,ok,ok,0.0,-27.95
+human_0180,Human Voice,common_voice,e9110e8bfc8072eb38c0a12ac7d3247c,What are you doing here?,2.448,32000,mp3,CC-0,spontaneous-speech-en-73087.mp3,ok,ok,0.0,-22.5
+human_0181,Human Voice,common_voice,e9110e8bfc8072eb38c0a12ac7d3247c,We don't have any plans for the weekends.,4.5,32000,mp3,CC-0,spontaneous-speech-en-73219.mp3,ok,ok,0.0,-32.62
+human_0182,Human Voice,common_voice,f660b73844d7d5d9f0291608ca62b64f,Other people.,2.88,32000,mp3,CC-0,spontaneous-speech-en-73334.mp3,ok,ok,0.0,-38.78
+human_0183,Human Voice,common_voice,dabb91ae48c18e63cfa52a3a0ed963c9,My favorite flower is Cauliflower,6.516,32000,mp3,CC-0,spontaneous-speech-en-73404.mp3,ok,ok,0.0,-23.07
+human_0184,Human Voice,common_voice,29157c7d902bd328beb56eb0669a33aa,Cake,2.232,32000,mp3,CC-0,spontaneous-speech-en-73420.mp3,ok,ok,0.0,-34.35
+human_0185,Human Voice,common_voice,29157c7d902bd328beb56eb0669a33aa,Wearing... down jacket.,3.06,32000,mp3,CC-0,spontaneous-speech-en-73422.mp3,ok,ok,0.0,-26.4
+human_0186,Human Voice,common_voice,5e10d1361aa55322e26172091112eded,How do you show love to a friend?,3.096,32000,mp3,CC-0,spontaneous-speech-en-73784.mp3,ok,ok,0.0,-26.85
+human_0187,Human Voice,common_voice,c7eeb87eff966955cdc132e65742a847,No.,5.04,32000,mp3,CC-0,spontaneous-speech-en-73842.mp3,ok,ok,0.0,-31.48
+human_0188,Human Voice,common_voice,90266788d4f6a720a76854a8ba7f087d,I don't like running,4.536,32000,mp3,CC-0,spontaneous-speech-en-73903.mp3,ok,ok,0.0,-32.27
+human_0189,Human Voice,common_voice,90266788d4f6a720a76854a8ba7f087d,I like to go to travel.,4.968,32000,mp3,CC-0,spontaneous-speech-en-73904.mp3,ok,ok,0.0,-26.6
+human_0190,Human Voice,common_voice,f1ef56cae78ee6e7d35796ec2e6499d9,How should crime be punished?,4.788,32000,mp3,CC-0,spontaneous-speech-en-73916.mp3,ok,ok,0.0,-25.38
+human_0191,Human Voice,common_voice,445ef55295ba14f25de1f279842ed600,"Yes, I do.",2.232,32000,mp3,CC-0,spontaneous-speech-en-73921.mp3,ok,ok,0.0,-24.35
+human_0192,Human Voice,common_voice,445ef55295ba14f25de1f279842ed600,I watch YouTube and Instagram.,4.032,32000,mp3,CC-0,spontaneous-speech-en-73923.mp3,ok,ok,0.0,-24.25
+human_0193,Human Voice,common_voice,445ef55295ba14f25de1f279842ed600,"I don't know, Toby.",2.916,32000,mp3,CC-0,spontaneous-speech-en-73925.mp3,ok,ok,0.0,-26.07
+human_0194,Human Voice,common_voice,445ef55295ba14f25de1f279842ed600,Today is sunny day.,4.608,32000,mp3,CC-0,spontaneous-speech-en-73927.mp3,ok,ok,0.0,-25.38
+human_0195,Human Voice,common_voice,445ef55295ba14f25de1f279842ed600,yes  hear that,2.736,32000,mp3,CC-0,spontaneous-speech-en-73928.mp3,ok,ok,0.0,-24.86
+human_0196,Human Voice,common_voice,03734baef6982cf6e22284fde5863f42,"Yes, I offer bright skin.",3.888,32000,mp3,CC-0,spontaneous-speech-en-73956.mp3,ok,ok,0.0,-27.22
+human_0197,Human Voice,common_voice,03734baef6982cf6e22284fde5863f42,It so hurts.,2.016,32000,mp3,CC-0,spontaneous-speech-en-73960.mp3,ok,ok,0.0,-25.77
+human_0198,Human Voice,common_voice,5679faf693e3d580a9e5e67a5f9fe242,It's so gray. And rainy. I hope it doesn't rain.,6.228,32000,mp3,CC-0,spontaneous-speech-en-73988.mp3,ok,ok,0.0,-25.7
+human_0199,Human Voice,common_voice,b55ce9a3bcf52aa003834aebf1499dd0,To like a paper.,2.376,32000,mp3,CC-0,spontaneous-speech-en-73993.mp3,ok,ok,0.0,-23.65
+human_0200,Human Voice,common_voice,b55ce9a3bcf52aa003834aebf1499dd0,"I think it's about, uh, money,",2.52,32000,mp3,CC-0,spontaneous-speech-en-73994.mp3,ok,ok,0.0,-22.67
+human_0201,Human Voice,common_voice,b55ce9a3bcf52aa003834aebf1499dd0,To contribute my voice.,2.988,32000,mp3,CC-0,spontaneous-speech-en-73997.mp3,ok,ok,0.0,-23.35
+human_0202,Human Voice,common_voice,c52b6acbf28e28ac68aafa479699c533,3匹。,2.268,32000,mp3,CC-0,spontaneous-speech-en-74027.mp3,ok,ok,0.0,-19.95
+human_0203,Human Voice,common_voice,5d94b28f09d421e01c02bfc7fd44fdc5,My earliest memories was...,4.464,32000,mp3,CC-0,spontaneous-speech-en-74033.mp3,ok,ok,0.0,-35.47
+human_0204,Human Voice,common_voice,49baf920d321f53bdb12c0f3102887c7,what is your greatest strength,4.428,32000,mp3,CC-0,spontaneous-speech-en-74034.mp3,ok,ok,1e-05,-20.49
+human_0205,Human Voice,common_voice,49baf920d321f53bdb12c0f3102887c7,Mo mo.,2.808,32000,mp3,CC-0,spontaneous-speech-en-74038.mp3,ok,ok,0.0,-19.2
+human_0206,Human Voice,common_voice,49baf920d321f53bdb12c0f3102887c7,Describe a visit to a cinema in your country.,3.78,32000,mp3,CC-0,spontaneous-speech-en-74040.mp3,ok,ok,0.0,-15.57
+human_0207,Human Voice,common_voice,49baf920d321f53bdb12c0f3102887c7,What are the schools like in your area?,3.636,32000,mp3,CC-0,spontaneous-speech-en-74043.mp3,ok,ok,2e-05,-17.35
+human_0208,Human Voice,common_voice,49baf920d321f53bdb12c0f3102887c7,Midori! She's in the garage!,2.628,32000,mp3,CC-0,spontaneous-speech-en-74045.mp3,ok,ok,0.00019,-13.62
+human_0209,Human Voice,common_voice,5a5de6cfd113fcacad2bdb317e43bd19,Wash my face and have breakfast.,7.236,32000,mp3,CC-0,spontaneous-speech-en-74049.mp3,ok,ok,0.0,-31.04
+human_0210,Human Voice,common_voice,5a5de6cfd113fcacad2bdb317e43bd19,Just have a conversation.,3.096,32000,mp3,CC-0,spontaneous-speech-en-74050.mp3,ok,ok,0.0,-30.28
+human_0211,Human Voice,common_voice,5a5de6cfd113fcacad2bdb317e43bd19,My mom,3.276,32000,mp3,CC-0,spontaneous-speech-en-74053.mp3,ok,ok,0.0,-33.51
+human_0212,Human Voice,common_voice,5a5de6cfd113fcacad2bdb317e43bd19,Oh.,3.6,32000,mp3,CC-0,spontaneous-speech-en-74054.mp3,ok,ok,0.0,-28.38
+human_0213,Human Voice,common_voice,5a5de6cfd113fcacad2bdb317e43bd19,I didn't drink today.,3.78,32000,mp3,CC-0,spontaneous-speech-en-74055.mp3,ok,ok,0.0,-32.01
+human_0214,Human Voice,common_voice,79bf32237ee6cb1b6444c2a658366da4,Who is your favorite celebrity or actor?,5.688,32000,mp3,CC-0,spontaneous-speech-en-74061.mp3,ok,ok,0.0,-19.07
+human_0215,Human Voice,common_voice,79bf32237ee6cb1b6444c2a658366da4,How can a small loans help women start businesses?,6.12,32000,mp3,CC-0,spontaneous-speech-en-74064.mp3,ok,ok,0.0,-20.64
+human_0216,Human Voice,common_voice,79bf32237ee6cb1b6444c2a658366da4,What is something that you believe very hard?,5.508,32000,mp3,CC-0,spontaneous-speech-en-74066.mp3,ok,ok,0.0,-20.36
+human_0217,Human Voice,common_voice,79bf32237ee6cb1b6444c2a658366da4,What is the weather like today?,3.708,32000,mp3,CC-0,spontaneous-speech-en-74070.mp3,ok,ok,0.0,-21.21
+human_0218,Human Voice,common_voice,79bf32237ee6cb1b6444c2a658366da4,Can you sing or play music?,7.2,32000,mp3,CC-0,spontaneous-speech-en-74071.mp3,ok,ok,0.0,-21.95
+human_0219,Human Voice,common_voice,6b5e9e267f7811ddab6e821d477fa859,My family like... eating food.,6.192,32000,mp3,CC-0,spontaneous-speech-en-74085.mp3,ok,ok,0.0,-34.77
+human_0220,Human Voice,common_voice,6b5e9e267f7811ddab6e821d477fa859,"Um, I sleep much time for my health.",6.84,32000,mp3,CC-0,spontaneous-speech-en-74087.mp3,ok,ok,0.0,-39.45
+human_0221,Human Voice,common_voice,5ba9f38da65ae32f07f460016fd2f8c7,Why do you think the sky is blue?,4.608,32000,mp3,CC-0,spontaneous-speech-en-74401.mp3,ok,ok,0.0,-23.71
+human_0222,Human Voice,common_voice,1bacd1a185d857fb7359fcfacefba7d2,Peak.,5.328,32000,mp3,CC-0,spontaneous-speech-en-74685.mp3,ok,ok,0.0,-25.51
+human_0223,Human Voice,common_voice,9a835d40759b562b2de6fd314d7af429,"To travel around the world, and see every famous mountain.",7.128,32000,mp3,CC-0,spontaneous-speech-en-74690.mp3,ok,ok,0.0,-23.24
+human_0224,Human Voice,common_voice,9a835d40759b562b2de6fd314d7af429,I would learn how to speak every language perfectly.,5.04,32000,mp3,CC-0,spontaneous-speech-en-74692.mp3,ok,ok,0.0,-23.91
+human_0225,Human Voice,common_voice,9a835d40759b562b2de6fd314d7af429,"My school is pretty normal, we have fun sports day and a big culture of festival every year.",7.56,32000,mp3,CC-0,spontaneous-speech-en-74693.mp3,ok,ok,0.0,-24.64
+human_0226,Human Voice,common_voice,9a835d40759b562b2de6fd314d7af429,That sounds like a very powerful message from history.,6.156,32000,mp3,CC-0,spontaneous-speech-en-74699.mp3,ok,ok,0.0,-24.07
+human_0227,Human Voice,common_voice,9a835d40759b562b2de6fd314d7af429,"Yes, I play the piano and I'm learning the acoustic guitar, too.",7.74,32000,mp3,CC-0,spontaneous-speech-en-74711.mp3,ok,ok,1e-05,-23.39
+human_0229,Human Voice,common_voice,e50489be61f28755c58bacdfd175ee3a,I'm so interested because of it.,4.14,32000,mp3,CC-0,spontaneous-speech-en-74726.mp3,ok,ok,0.0,-28.68
+human_0230,Human Voice,common_voice,95ba8f54cec9fd2c8f731bfbfd0535c5,Do you give to charity? How?,2.808,32000,mp3,CC-0,spontaneous-speech-en-74804.mp3,ok,ok,0.0,-24.32
+human_0231,Human Voice,common_voice,95ba8f54cec9fd2c8f731bfbfd0535c5,How do you feel about swimming? Why?,3.096,32000,mp3,CC-0,spontaneous-speech-en-74808.mp3,ok,ok,0.0,-26.85
+human_0232,Human Voice,common_voice,63f4b9d7acb7d1ab648fce26b74238a2,What is most important teach children?,5.22,32000,mp3,CC-0,spontaneous-speech-en-74811.mp3,ok,ok,1e-05,-15.06
+human_0233,Human Voice,common_voice,63f4b9d7acb7d1ab648fce26b74238a2,This is one of your favorite smell.,2.736,32000,mp3,CC-0,spontaneous-speech-en-74824.mp3,ok,ok,5e-05,-12.75
+human_0234,Human Voice,common_voice,1e3c07564eac772125fd3cc76447d3a2,"Yes, I like it.",2.448,32000,mp3,CC-0,spontaneous-speech-en-74833.mp3,ok,ok,0.0,-22.72
+human_0235,Human Voice,common_voice,7000a6f7d3df068f2f708dcacda6bd2a,What is your favourite book about?,4.176,32000,mp3,CC-0,spontaneous-speech-en-74839.mp3,ok,ok,0.0,-24.32
+human_0236,Human Voice,common_voice,7000a6f7d3df068f2f708dcacda6bd2a,What do you believe about God?,4.032,32000,mp3,CC-0,spontaneous-speech-en-74840.mp3,ok,ok,0.0,-26.46
+human_0237,Human Voice,common_voice,7000a6f7d3df068f2f708dcacda6bd2a,What is a major turning point in your life?,3.456,32000,mp3,CC-0,spontaneous-speech-en-74842.mp3,ok,ok,0.0,-26.36
+human_0238,Human Voice,common_voice,7000a6f7d3df068f2f708dcacda6bd2a,How do you think AI can be used in everyday life?,4.68,32000,mp3,CC-0,spontaneous-speech-en-74843.mp3,ok,ok,0.0,-25.59
+human_0239,Human Voice,common_voice,7000a6f7d3df068f2f708dcacda6bd2a,What are the cars like where you live?,5.184,32000,mp3,CC-0,spontaneous-speech-en-74844.mp3,ok,ok,0.0,-25.27
+human_0240,Human Voice,common_voice,4042a918ae31aa02cea63ab790405b0f,What does the sky look like in your area?,5.22,32000,mp3,CC-0,spontaneous-speech-en-74877.mp3,ok,ok,0.0,-23.87
+human_0241,Human Voice,common_voice,422fdf54118a69b89b2c9d2fc3a4b1b6,It's cloudy.,2.196,32000,mp3,CC-0,spontaneous-speech-en-74882.mp3,ok,ok,0.0,-41.53
+human_0242,Human Voice,common_voice,422fdf54118a69b89b2c9d2fc3a4b1b6,It is an animation to the school.,3.6,32000,mp3,CC-0,spontaneous-speech-en-74884.mp3,ok,ok,0.0,-32.9
+human_0243,Human Voice,common_voice,422fdf54118a69b89b2c9d2fc3a4b1b6,"Yes, they does.",2.268,32000,mp3,CC-0,spontaneous-speech-en-74885.mp3,ok,ok,0.0,-34.74
+human_0244,Human Voice,common_voice,2ef382b975150ab45323b83123a6e144,Hi.,2.7,32000,mp3,CC-0,spontaneous-speech-en-74908.mp3,ok,ok,0.0,-28.38
+human_0245,Human Voice,common_voice,bd3893c0fdb19a99bf979627a65c4d62,Ghost!,2.016,32000,mp3,CC-0,spontaneous-speech-en-74935.mp3,ok,ok,0.0,-22.78
+human_0246,Human Voice,common_voice,bd3893c0fdb19a99bf979627a65c4d62,Neighboring countries,3.78,32000,mp3,CC-0,spontaneous-speech-en-74937.mp3,ok,ok,0.0,-27.48
+human_0247,Human Voice,common_voice,bd3893c0fdb19a99bf979627a65c4d62,My birthday.,2.16,32000,mp3,CC-0,spontaneous-speech-en-74939.mp3,ok,ok,0.0,-25.18
+human_0248,Human Voice,common_voice,bd3893c0fdb19a99bf979627a65c4d62,when I die,2.016,32000,mp3,CC-0,spontaneous-speech-en-74940.mp3,ok,ok,0.0,-27.78
+human_0249,Human Voice,common_voice,2d5e0c8d8dd1e2f00947d86416b573f0,Nineteen forty nine,2.412,32000,mp3,CC-0,spontaneous-speech-en-74942.mp3,ok,ok,0.0,-21.52
+human_0250,Human Voice,common_voice,5b24cd0ec54c60d4391c36d7f5a3b1ea,Fortnite.,2.052,32000,mp3,CC-0,spontaneous-speech-en-75168.mp3,ok,ok,0.0,-24.45
+human_0251,Human Voice,common_voice,730a209dd43f9eacb5dfd631501ed202,I am proud about my: humour.,5.328,32000,mp3,CC-0,spontaneous-speech-en-75452.mp3,ok,ok,0.0,-27.27
+human_0252,Human Voice,common_voice,730a209dd43f9eacb5dfd631501ed202,"Uh, maybe the children of the people dying.",4.536,32000,mp3,CC-0,spontaneous-speech-en-75453.mp3,ok,ok,0.0,-24.11
+human_0253,Human Voice,common_voice,730a209dd43f9eacb5dfd631501ed202,I never wear glasses.,3.708,32000,mp3,CC-0,spontaneous-speech-en-75454.mp3,ok,ok,0.0,-24.39
+human_0254,Human Voice,common_voice,a27026329b9fba4713c8d88c9ef855e9,haaaa,2.268,32000,mp3,CC-0,spontaneous-speech-en-75512.mp3,ok,ok,0.0,-23.69
+human_0255,Human Voice,common_voice,a27026329b9fba4713c8d88c9ef855e9,Neither.,2.556,32000,mp3,CC-0,spontaneous-speech-en-75524.mp3,ok,ok,0.0,-34.31
+human_0275,Human Voice,librispeech,1272,MISTER QUILTER IS THE APOSTLE OF THE MIDDLE CLASSES AND WE ARE GLAD TO WELCOME HIS GOSPEL,5.855,16000,flac,CC BY 4.0,1272-128104-0000.flac,ok,ok,0.0,-24.16
+human_0276,Human Voice,librispeech,1272,NOR IS MISTER QUILTER'S MANNER LESS INTERESTING THAN HIS MATTER,4.815,16000,flac,CC BY 4.0,1272-128104-0001.flac,ok,ok,0.0,-21.82
+human_0277,Human Voice,librispeech,1272,ON THE GENERAL PRINCIPLES OF ART MISTER QUILTER WRITES WITH EQUAL LUCIDITY,5.64,16000,flac,CC BY 4.0,1272-128104-0006.flac,ok,ok,0.0,-25.08
+human_0278,Human Voice,librispeech,1272,AS FOR ETCHINGS THEY ARE OF TWO KINDS BRITISH AND FOREIGN,5.12,16000,flac,CC BY 4.0,1272-128104-0008.flac,ok,ok,0.0,-23.83
+human_0279,Human Voice,librispeech,1272,NEAR THE FIRE AND THE ORNAMENTS FRED BROUGHT HOME FROM INDIA ON THE MANTEL BOARD,5.6,16000,flac,CC BY 4.0,1272-128104-0010.flac,ok,ok,0.0,-23.47
+human_0280,Human Voice,librispeech,1272,ONLY UNFORTUNATELY HIS OWN WORK NEVER DOES GET GOOD,5.38,16000,flac,CC BY 4.0,1272-128104-0012.flac,ok,ok,0.0,-20.99
+human_0281,Human Voice,librispeech,1272,MISTER QUILTER HAS MISSED HIS CHANCE FOR HE HAS FAILED EVEN TO MAKE HIMSELF THE TUPPER OF PAINTING,7.1,16000,flac,CC BY 4.0,1272-128104-0013.flac,ok,ok,0.0,-24.6
+human_0282,Human Voice,librispeech,1272,BY HARRY QUILTER M A,2.245,16000,flac,CC BY 4.0,1272-128104-0014.flac,ok,ok,0.0,-25.22
+human_0283,Human Voice,librispeech,1272,THE LITTLE GIRL HAD BEEN ASLEEP BUT SHE HEARD THE RAPS AND OPENED THE DOOR,4.755,16000,flac,CC BY 4.0,1272-135031-0003.flac,ok,ok,0.0,-25.76
+human_0284,Human Voice,librispeech,1272,THE KING HAS FLED IN DISGRACE AND YOUR FRIENDS ARE ASKING FOR YOU,4.225,16000,flac,CC BY 4.0,1272-135031-0004.flac,ok,ok,0.0,-23.59
+human_0285,Human Voice,librispeech,1462,HUGH'S WRITTEN A DELIGHTFUL PART FOR HER AND SHE'S QUITE INEXPRESSIBLE,3.985,16000,flac,CC BY 4.0,1462-170138-0001.flac,ok,ok,0.0,-24.87
+human_0286,Human Voice,librispeech,1462,I HAPPEN TO HAVE MAC CONNELL'S BOX FOR TONIGHT OR THERE'D BE NO CHANCE OF OUR GETTING PLACES,4.645,16000,flac,CC BY 4.0,1462-170138-0002.flac,ok,ok,0.0,-24.0
+human_0287,Human Voice,librispeech,1462,ALEXANDER EXCLAIMED MILDLY,2.32,16000,flac,CC BY 4.0,1462-170138-0003.flac,ok,ok,0.0,-24.84
+human_0288,Human Voice,librispeech,1462,MYSELF I ALWAYS KNEW SHE HAD IT IN HER,2.51,16000,flac,CC BY 4.0,1462-170138-0004.flac,ok,ok,0.0,-20.79
+human_0289,Human Voice,librispeech,1462,AS THEY SAT DOWN A BURST OF APPLAUSE DREW ALEXANDER'S ATTENTION TO THE STAGE,5.255,16000,flac,CC BY 4.0,1462-170138-0007.flac,ok,ok,0.0,-23.17
+human_0290,Human Voice,librispeech,1462,OF COURSE HILDA IS IRISH THE BURGOYNES HAVE BEEN STAGE PEOPLE FOR GENERATIONS AND SHE HAS THE IRISH VOICE,6.32,16000,flac,CC BY 4.0,1462-170138-0008.flac,ok,ok,0.0,-23.52
+human_0291,Human Voice,librispeech,1462,IT'S DELIGHTFUL TO HEAR IT IN A LONDON THEATRE,2.505,16000,flac,CC BY 4.0,1462-170138-0009.flac,ok,ok,0.0,-23.25
+human_0292,Human Voice,librispeech,1462,MAC CONNELL LET ME INTRODUCE MISTER BARTLEY ALEXANDER,3.86,16000,flac,CC BY 4.0,1462-170138-0012.flac,ok,ok,0.0,-22.72
+human_0293,Human Voice,librispeech,1462,THE PLAYWRIGHT GAVE MAINHALL A CURIOUS LOOK OUT OF HIS DEEP SET FADED EYES AND MADE A WRY FACE,7.02,16000,flac,CC BY 4.0,1462-170138-0013.flac,ok,ok,0.0,-23.7
+human_0294,Human Voice,librispeech,1462,HE NODDED CURTLY AND MADE FOR THE DOOR DODGING ACQUAINTANCES AS HE WENT,4.92,16000,flac,CC BY 4.0,1462-170138-0014.flac,ok,ok,0.0,-23.83
+human_0295,Human Voice,librispeech,1673,YET THE MOST CHARITABLE CRITICISM MUST REFUSE THESE SECTARIES ANY KNOWLEDGE OF THE PURE AND PROPER DIVINITY OF CHRIST,7.85,16000,flac,CC BY 4.0,1673-143396-0002.flac,ok,ok,0.0,-19.62
+human_0296,Human Voice,librispeech,1673,BUT THE PREVAILING DOCTRINE OF THE ETERNITY AND INHERENT PRAVITY OF MATTER INFECTED THE PRIMITIVE CHURCHES OF THE EAST,7.095,16000,flac,CC BY 4.0,1673-143396-0007.flac,ok,ok,0.0,-20.33
+human_0297,Human Voice,librispeech,1673,THEIR MURMURS WERE VARIOUSLY SILENCED BY THE SECTARIES WHO ESPOUSED AND MODIFIED THE DOUBLE SYSTEM OF CERINTHUS,6.305,16000,flac,CC BY 4.0,1673-143396-0015.flac,ok,ok,0.0,-18.66
+human_0298,Human Voice,librispeech,1673,EXTERMINATE WITH ME THE HERETICS AND WITH YOU I WILL EXTERMINATE THE PERSIANS,5.16,16000,flac,CC BY 4.0,1673-143397-0007.flac,ok,ok,0.0,-16.71
+human_0299,Human Voice,librispeech,1673,AT THESE BLASPHEMOUS SOUNDS THE PILLARS OF THE SANCTUARY WERE SHAKEN,4.275,16000,flac,CC BY 4.0,1673-143397-0008.flac,ok,ok,0.0,-21.58
+human_0300,Human Voice,librispeech,1673,BUT THE VATICAN RECEIVED WITH OPEN ARMS THE MESSENGERS OF EGYPT,3.6,16000,flac,CC BY 4.0,1673-143397-0009.flac,ok,ok,0.0,-17.72
+human_0301,Human Voice,librispeech,1673,BY THE VIGILANCE OF MEMNON THE CHURCHES WERE SHUT AGAINST THEM AND A STRONG GARRISON WAS THROWN INTO THE CATHEDRAL,6.675,16000,flac,CC BY 4.0,1673-143397-0013.flac,ok,ok,0.0,-22.7
+human_0302,Human Voice,librispeech,1673,RETURN TO YOUR PROVINCES AND MAY YOUR PRIVATE VIRTUES REPAIR THE MISCHIEF AND SCANDAL OF YOUR MEETING,6.345,16000,flac,CC BY 4.0,1673-143397-0015.flac,ok,ok,0.0,-19.53
+human_0303,Human Voice,librispeech,1673,BUT IN THIS AWFUL MOMENT OF THE DANGER OF THE CHURCH THEIR VOW WAS SUPERSEDED BY A MORE SUBLIME AND INDISPENSABLE DUTY,7.055,16000,flac,CC BY 4.0,1673-143397-0017.flac,ok,ok,0.0,-21.61
+human_0304,Human Voice,librispeech,1673,AT THE SAME TIME EVERY AVENUE OF THE THRONE WAS ASSAULTED WITH GOLD,4.265,16000,flac,CC BY 4.0,1673-143397-0018.flac,ok,ok,0.0,-19.67
+human_0305,Human Voice,librispeech,174,HE HAD NEVER BEEN FATHER LOVER HUSBAND FRIEND,4.53,16000,flac,CC BY 4.0,174-168635-0000.flac,ok,ok,0.0,-28.18
+human_0306,Human Voice,librispeech,174,THE HEART OF THAT EX CONVICT WAS FULL OF VIRGINITY,4.65,16000,flac,CC BY 4.0,174-168635-0001.flac,ok,ok,0.0,-27.8
+human_0307,Human Voice,librispeech,174,COSETTE ON HER SIDE HAD ALSO UNKNOWN TO HERSELF BECOME ANOTHER BEING POOR LITTLE THING,7.93,16000,flac,CC BY 4.0,174-168635-0005.flac,ok,ok,0.0,-26.72
+human_0308,Human Voice,librispeech,174,SHE FELT THAT WHICH SHE HAD NEVER FELT BEFORE A SENSATION OF EXPANSION,6.57,16000,flac,CC BY 4.0,174-168635-0006.flac,ok,ok,0.0,-29.76
+human_0309,Human Voice,librispeech,174,TO MEET WAS TO FIND EACH OTHER,3.28,16000,flac,CC BY 4.0,174-168635-0009.flac,ok,ok,0.0,-30.74
+human_0310,Human Voice,librispeech,174,MOREOVER JEAN VALJEAN HAD CHOSEN HIS REFUGE WELL,4.645,16000,flac,CC BY 4.0,174-168635-0011.flac,ok,ok,0.0,-24.22
+human_0311,Human Voice,librispeech,174,WEEK FOLLOWED WEEK THESE TWO BEINGS LED A HAPPY LIFE IN THAT HOVEL,5.87,16000,flac,CC BY 4.0,174-168635-0013.flac,ok,ok,0.0,-29.84
+human_0312,Human Voice,librispeech,174,COSETTE WAS NO LONGER IN RAGS SHE WAS IN MOURNING,4.825,16000,flac,CC BY 4.0,174-168635-0014.flac,ok,ok,0.0,-28.19
+human_0313,Human Voice,librispeech,174,AND THEN HE TALKED OF HER MOTHER AND HE MADE HER PRAY,4.19,16000,flac,CC BY 4.0,174-168635-0015.flac,ok,ok,0.0,-26.96
+human_0314,Human Voice,librispeech,174,HE PASSED HOURS IN WATCHING HER DRESSING AND UNDRESSING HER DOLL AND IN LISTENING TO HER PRATTLE,7.06,16000,flac,CC BY 4.0,174-168635-0016.flac,ok,ok,0.0,-27.12
+human_0315,Human Voice,librispeech,1919,ILLUSTRATION LONG PEPPER,2.66,16000,flac,CC BY 4.0,1919-142785-0000.flac,ok,ok,0.0,-23.0
+human_0316,Human Voice,librispeech,1919,THE LONG PEPPER IS LESS AROMATIC THAN THE BLACK BUT ITS OIL IS MORE PUNGENT,5.405,16000,flac,CC BY 4.0,1919-142785-0003.flac,ok,ok,0.0,-21.56
+human_0317,Human Voice,librispeech,1919,ILLUSTRATION THE CUCUMBER,2.8,16000,flac,CC BY 4.0,1919-142785-0006.flac,ok,ok,0.0,-23.99
+human_0318,Human Voice,librispeech,1919,SEASONABLE THIS RECIPE SHOULD BE USED IN JUNE JULY OR AUGUST,5.84,16000,flac,CC BY 4.0,1919-142785-0009.flac,ok,ok,0.0,-23.22
+human_0319,Human Voice,librispeech,1919,MODE PUT THE MILK IN A VERY CLEAN SAUCEPAN AND LET IT BOIL,5.405,16000,flac,CC BY 4.0,1919-142785-0012.flac,ok,ok,0.0,-23.45
+human_0320,Human Voice,librispeech,1919,BEAT THE EGGS STIR TO THEM THE MILK AND POUNDED SUGAR AND PUT THE MIXTURE INTO A JUG,6.01,16000,flac,CC BY 4.0,1919-142785-0013.flac,ok,ok,0.0,-23.77
+human_0321,Human Voice,librispeech,1919,WHEN IT IS SUFFICIENTLY THICK TAKE IT OFF AS IT SHOULD NOT BOIL,4.29,16000,flac,CC BY 4.0,1919-142785-0015.flac,ok,ok,0.0,-24.03
+human_0322,Human Voice,librispeech,1919,ILLUSTRATION THE LEMON,2.78,16000,flac,CC BY 4.0,1919-142785-0016.flac,ok,ok,0.0,-27.26
+human_0323,Human Voice,librispeech,1919,THE LEMON THIS FRUIT IS A NATIVE OF ASIA AND IS MENTIONED BY VIRGIL AS AN ANTIDOTE TO POISON,7.105,16000,flac,CC BY 4.0,1919-142785-0017.flac,ok,ok,0.0,-25.74
+human_0324,Human Voice,librispeech,1919,IT IS HARDIER THAN THE ORANGE AND AS ONE OF THE CITRON TRIBE WAS BROUGHT INTO EUROPE BY THE ARABIANS,7.06,16000,flac,CC BY 4.0,1919-142785-0018.flac,ok,ok,0.0,-25.67
+human_0325,Human Voice,librispeech,1988,IT'S NO BETTER THAN A BADGER HOLE NO PROPER DUGOUT AT ALL,4.395,16000,flac,CC BY 4.0,1988-147956-0002.flac,ok,ok,0.0,-24.69
+human_0326,Human Voice,librispeech,1988,NOW WHY IS THAT OTTO,2.495,16000,flac,CC BY 4.0,1988-147956-0003.flac,ok,ok,0.0,-22.82
+human_0327,Human Voice,librispeech,1988,VERY GLAD VERY GLAD SHE EJACULATED,3.47,16000,flac,CC BY 4.0,1988-147956-0005.flac,ok,ok,0.0,-21.81
+human_0328,Human Voice,librispeech,1988,YOU'LL GET FIXED UP COMFORTABLE AFTER WHILE MISSUS SHIMERDA MAKE GOOD HOUSE,5.38,16000,flac,CC BY 4.0,1988-147956-0006.flac,ok,ok,0.0,-19.93
+human_0329,Human Voice,librispeech,1988,MY GRANDMOTHER ALWAYS SPOKE IN A VERY LOUD TONE TO FOREIGNERS AS IF THEY WERE DEAF,5.865,16000,flac,CC BY 4.0,1988-147956-0007.flac,ok,ok,0.0,-24.28
+human_0330,Human Voice,librispeech,1988,THE FAMILY HAD BEEN LIVING ON CORNCAKES AND SORGHUM MOLASSES FOR THREE DAYS,5.16,16000,flac,CC BY 4.0,1988-147956-0009.flac,ok,ok,0.0,-25.5
+human_0331,Human Voice,librispeech,1988,I REMEMBERED WHAT THE CONDUCTOR HAD SAID ABOUT HER EYES,3.855,16000,flac,CC BY 4.0,1988-147956-0010.flac,ok,ok,0.0,-23.36
+human_0332,Human Voice,librispeech,1988,HER SKIN WAS BROWN TOO AND IN HER CHEEKS SHE HAD A GLOW OF RICH DARK COLOR,5.23,16000,flac,CC BY 4.0,1988-147956-0011.flac,ok,ok,0.0,-25.99
+human_0333,Human Voice,librispeech,1988,EVEN FROM A DISTANCE ONE COULD SEE THAT THERE WAS SOMETHING STRANGE ABOUT THIS BOY,4.57,16000,flac,CC BY 4.0,1988-147956-0012.flac,ok,ok,0.0,-26.33
+human_0334,Human Voice,librispeech,1988,HE WAS BORN LIKE THAT THE OTHERS ARE SMART,2.89,16000,flac,CC BY 4.0,1988-147956-0013.flac,ok,ok,0.0,-22.74
+human_0335,Human Voice,librispeech,1993,HOW INFINITE THE WEALTH OF LOVE AND HOPE GARNERED IN THESE SAME TINY TREASURE HOUSES AND OH,6.715,16000,flac,CC BY 4.0,1993-147149-0000.flac,ok,ok,0.0,-43.48
+human_0336,Human Voice,librispeech,1993,THE GHOUL LIKE FEVER WAS NOT TO BE BRAVED WITH IMPUNITY AND BAULKED OF ITS PREY,5.76,16000,flac,CC BY 4.0,1993-147149-0002.flac,ok,ok,0.0,-42.96
+human_0337,Human Voice,librispeech,1993,MARGARET MET JEM WILSON SEVERAL DAYS AFTER HIS BROTHERS WERE SERIOUSLY ILL AND HEARD FROM HIM THE STATE OF THINGS AT HIS HOME,7.4,16000,flac,CC BY 4.0,1993-147149-0004.flac,ok,ok,0.0,-42.54
+human_0338,Human Voice,librispeech,1993,SHE STOPPED WITH HER HAND ON THE LATCH OF THE WILSONS DOOR TO STILL HER BEATING HEART AND LISTENED TO THE HUSHED QUIET WITHIN,7.98,16000,flac,CC BY 4.0,1993-147149-0005.flac,ok,ok,0.0,-42.37
+human_0339,Human Voice,librispeech,1993,OVER THE CHILD WHICH YET BREATHED THE FATHER BENT WATCHING ANXIOUSLY FOR SOME GROUND OF HOPE WHERE HOPE THERE WAS NONE,7.91,16000,flac,CC BY 4.0,1993-147149-0007.flac,ok,ok,0.0,-43.91
+human_0340,Human Voice,librispeech,1993,IS THERE ANY CHANCE FOR THE OTHER ONE THINK YOU,3.39,16000,flac,CC BY 4.0,1993-147149-0008.flac,ok,ok,0.0,-43.92
+human_0341,Human Voice,librispeech,1993,WISHING HIM SAID MARY IN A TONE OF INQUIRY,3.28,16000,flac,CC BY 4.0,1993-147149-0010.flac,ok,ok,0.0,-45.52
+human_0342,Human Voice,librispeech,1993,THEN THE MOTHER LIFTED UP HER VOICE AND WEPT,3.12,16000,flac,CC BY 4.0,1993-147149-0011.flac,ok,ok,0.0,-42.56
+human_0343,Human Voice,librispeech,1993,HER CRIES BROUGHT HER HUSBAND DOWN TO TRY WITH HIS ACHING HEART TO COMFORT HERS,5.28,16000,flac,CC BY 4.0,1993-147149-0012.flac,ok,ok,0.0,-42.89
+human_0344,Human Voice,librispeech,1993,MARY AND ALICE DREW NEAR THE FIRE AND STOOD IN QUIET SORROW FOR SOME TIME,5.075,16000,flac,CC BY 4.0,1993-147149-0013.flac,ok,ok,0.0,-41.36
+human_0345,Human Voice,librispeech,2035,THIS CHANGE CAME ABOUT FROM AN ADVENTURE WE HAD TOGETHER,3.925,16000,flac,CC BY 4.0,2035-147960-0001.flac,ok,ok,0.0,-28.79
+human_0346,Human Voice,librispeech,2035,THERE HAD BEEN ANOTHER BLACK FROST THE NIGHT BEFORE AND THE AIR WAS CLEAR AND HEADY AS WINE,5.84,16000,flac,CC BY 4.0,2035-147960-0003.flac,ok,ok,0.0,-25.96
+human_0347,Human Voice,librispeech,2035,IT WAS ON ONE OF THESE GRAVEL BEDS THAT I MET MY ADVENTURE,4.17,16000,flac,CC BY 4.0,2035-147960-0004.flac,ok,ok,0.0,-23.45
+human_0348,Human Voice,librispeech,2035,I WHIRLED ROUND AND THERE ON ONE OF THOSE DRY GRAVEL BEDS WAS THE BIGGEST SNAKE I HAD EVER SEEN,6.585,16000,flac,CC BY 4.0,2035-147960-0005.flac,ok,ok,0.0,-24.13
+human_0349,Human Voice,librispeech,2035,I KNOW I AM JUST AWFUL JIM I WAS SO SCARED,3.315,16000,flac,CC BY 4.0,2035-147960-0006.flac,ok,ok,0.0,-23.25
+human_0350,Human Voice,librispeech,2035,I NEVER KNOW YOU WAS SO BRAVE JIM SHE WENT ON COMFORTINGLY,4.6,16000,flac,CC BY 4.0,2035-147960-0007.flac,ok,ok,0.0,-27.89
+human_0351,Human Voice,librispeech,2035,A FAINT FETID SMELL CAME FROM HIM AND A THREAD OF GREEN LIQUID OOZED FROM HIS CRUSHED HEAD,6.21,16000,flac,CC BY 4.0,2035-147960-0008.flac,ok,ok,0.0,-26.18
+human_0352,Human Voice,librispeech,2035,LOOK TONY THAT'S HIS POISON I SAID,3.5,16000,flac,CC BY 4.0,2035-147960-0009.flac,ok,ok,0.0,-26.21
+human_0353,Human Voice,librispeech,2035,WE DECIDED THAT ANTONIA SHOULD RIDE DUDE HOME AND I WOULD WALK,4.38,16000,flac,CC BY 4.0,2035-147960-0011.flac,ok,ok,0.0,-24.07
+human_0354,Human Voice,librispeech,2035,I FOLLOWED WITH THE SPADE OVER MY SHOULDER DRAGGING MY SNAKE,4.255,16000,flac,CC BY 4.0,2035-147960-0012.flac,ok,ok,0.0,-22.66
+human_0355,Human Voice,librispeech,2078,KIRKLEATHAM YEAST,2.195,16000,flac,CC BY 4.0,2078-142845-0000.flac,ok,ok,0.0,-22.42
+human_0356,Human Voice,librispeech,2078,SEVENTEEN SEVENTEEN,2.135,16000,flac,CC BY 4.0,2078-142845-0001.flac,ok,ok,0.0,-23.58
+human_0357,Human Voice,librispeech,2078,TO MAKE GOOD HOME MADE BREAD,2.915,16000,flac,CC BY 4.0,2078-142845-0002.flac,ok,ok,0.0,-21.32
+human_0358,Human Voice,librispeech,2078,SEVENTEEN EIGHTEEN,2.075,16000,flac,CC BY 4.0,2078-142845-0003.flac,ok,ok,0.0,-23.49
+human_0359,Human Voice,librispeech,2078,ILLUSTRATION ITALIAN MILLET,3.435,16000,flac,CC BY 4.0,2078-142845-0009.flac,ok,ok,0.0,-23.8
+human_0360,Human Voice,librispeech,2078,IT WILL GROW ON POOR SOILS AND IS EXTREMELY PRODUCTIVE,4.53,16000,flac,CC BY 4.0,2078-142845-0011.flac,ok,ok,0.0,-22.6
+human_0361,Human Voice,librispeech,2078,ILLUSTRATION MAIZE PLANT,3.53,16000,flac,CC BY 4.0,2078-142845-0016.flac,ok,ok,0.0,-23.74
+human_0362,Human Voice,librispeech,2078,MAIZE NEXT TO WHEAT AND RICE MAIZE IS THE GRAIN MOST USED IN THE NOURISHMENT OF MAN,6.485,16000,flac,CC BY 4.0,2078-142845-0017.flac,ok,ok,0.0,-22.01
+human_0363,Human Voice,librispeech,2078,IF CARRIED ANY DISTANCE IT SHOULD BE STORED AWAY IN AIR TIGHT VESSELS,5.33,16000,flac,CC BY 4.0,2078-142845-0018.flac,ok,ok,0.0,-23.75
+human_0364,Human Voice,librispeech,2078,SOUR MILK OR BUTTERMILK MAY BE USED BUT THEN A LITTLE LESS ACID WILL BE NEEDED,6.14,16000,flac,CC BY 4.0,2078-142845-0021.flac,ok,ok,0.0,-23.06
+human_0365,Human Voice,librispeech,2086,IN GOOD FAITH HOWEVER HE IS NOT SUFFICIENTLY IMAGINATIVE TO FLATTER HIMSELF WITH THE SLIGHTEST HOPE OF THIS KIND,6.97,16000,flac,CC BY 4.0,2086-149214-0001.flac,ok,ok,0.0,-24.82
+human_0366,Human Voice,librispeech,2086,PHOEBE WONDERED WHOSE CARE AND TOIL IT COULD HAVE BEEN THAT HAD PLANTED THESE VEGETABLES AND KEPT THE SOIL SO CLEAN AND ORDERLY,7.22,16000,flac,CC BY 4.0,2086-149220-0004.flac,ok,ok,0.0,-24.12
+human_0367,Human Voice,librispeech,2086,IT NOW CONTAINED ONLY CHANTICLEER HIS TWO WIVES AND A SOLITARY CHICKEN,5.24,16000,flac,CC BY 4.0,2086-149220-0007.flac,ok,ok,0.0,-24.1
+human_0368,Human Voice,librispeech,2086,MISS HEPZIBAH I SUPPOSE WILL INTERWEAVE THE FACT WITH HER OTHER TRADITIONS AND SET IT DOWN THAT THE FOWLS KNOW YOU TO BE A PYNCHEON,7.52,16000,flac,CC BY 4.0,2086-149220-0016.flac,ok,ok,0.0,-24.01
+human_0369,Human Voice,librispeech,2086,I PREFER TO THINK AND SO WOULD MISS HEPZIBAH THAT THEY RECOGNIZE THE FAMILY TONE FOR YOU ARE A PYNCHEON,6.83,16000,flac,CC BY 4.0,2086-149220-0018.flac,ok,ok,0.0,-24.41
+human_0370,Human Voice,librispeech,2086,I TURN UP THE EARTH BY WAY OF PASTIME,2.93,16000,flac,CC BY 4.0,2086-149220-0020.flac,ok,ok,0.0,-23.52
+human_0371,Human Voice,librispeech,2086,IT IS LIKE A BANDAGE OVER ONE'S EYES TO COME INTO IT,3.335,16000,flac,CC BY 4.0,2086-149220-0021.flac,ok,ok,0.0,-25.74
+human_0372,Human Voice,librispeech,2086,MOST OF MY LIKENESSES DO LOOK UNAMIABLE BUT THE VERY SUFFICIENT REASON I FANCY IS BECAUSE THE ORIGINALS ARE SO,7.365,16000,flac,CC BY 4.0,2086-149220-0023.flac,ok,ok,0.0,-24.98
+human_0373,Human Voice,librispeech,2086,THERE IS A WONDERFUL INSIGHT IN HEAVEN'S BROAD AND SIMPLE SUNSHINE,3.805,16000,flac,CC BY 4.0,2086-149220-0024.flac,ok,ok,0.0,-25.97
+human_0374,Human Voice,librispeech,2086,YET THE ORIGINAL WEARS TO COMMON EYES A VERY DIFFERENT EXPRESSION,4.81,16000,flac,CC BY 4.0,2086-149220-0026.flac,ok,ok,0.0,-23.33
+human_0375,Human Voice,librispeech,2277,TO CARRIE THE SOUND OF THE LITTLE BELLS UPON THE HORSE CARS AS THEY TINKLED IN AND OUT OF HEARING WAS AS PLEASING AS IT WAS NOVEL,7.04,16000,flac,CC BY 4.0,2277-149874-0001.flac,ok,ok,0.0,-27.29
+human_0376,Human Voice,librispeech,2277,TO HIM THE PRESENCE OR ABSENCE OF HIS WIFE'S SISTER WAS A MATTER OF INDIFFERENCE,5.095,16000,flac,CC BY 4.0,2277-149874-0002.flac,ok,ok,0.0,-26.96
+human_0377,Human Voice,librispeech,2277,HE WAS OF A CLEAN SAVING DISPOSITION AND HAD ALREADY PAID A NUMBER OF MONTHLY INSTALMENTS ON TWO LOTS FAR OUT ON THE WEST SIDE,7.7,16000,flac,CC BY 4.0,2277-149874-0003.flac,ok,ok,0.0,-25.15
+human_0378,Human Voice,librispeech,2277,HIS AMBITION WAS SOME DAY TO BUILD A HOUSE ON THEM,3.215,16000,flac,CC BY 4.0,2277-149874-0004.flac,ok,ok,0.0,-26.51
+human_0379,Human Voice,librispeech,2277,SHE HAD SOME SLIGHT GIFT OF OBSERVATION AND THAT SENSE SO RICH IN EVERY WOMAN INTUITION,6.37,16000,flac,CC BY 4.0,2277-149874-0005.flac,ok,ok,0.0,-27.32
+human_0380,Human Voice,librispeech,2277,THE WALLS OF THE ROOMS WERE DISCORDANTLY PAPERED,2.745,16000,flac,CC BY 4.0,2277-149874-0006.flac,ok,ok,0.0,-24.55
+human_0381,Human Voice,librispeech,2277,THE FLOORS WERE COVERED WITH MATTING AND THE HALL LAID WITH A THIN RAG CARPET,4.4,16000,flac,CC BY 4.0,2277-149874-0007.flac,ok,ok,0.0,-25.93
+human_0382,Human Voice,librispeech,2277,THEN SHE WALKED AND SANG TO IT UNTIL HANSON DISTURBED IN HIS READING CAME AND TOOK IT,5.385,16000,flac,CC BY 4.0,2277-149874-0008.flac,ok,ok,0.0,-27.78
+human_0383,Human Voice,librispeech,2277,ONE COULD SEE THAT HE WAS VERY MUCH WRAPPED UP IN HIS OFFSPRING,3.35,16000,flac,CC BY 4.0,2277-149874-0009.flac,ok,ok,0.0,-26.88
+human_0384,Human Voice,librispeech,2277,NOW NOW HE SAID WALKING THERE THERE AND THERE WAS A CERTAIN SWEDISH ACCENT NOTICEABLE IN HIS VOICE,7.42,16000,flac,CC BY 4.0,2277-149874-0010.flac,ok,ok,0.0,-26.7
+human_0385,Human Voice,librispeech,2412,PREFACE TO SECOND EDITION,2.55,16000,flac,CC BY 4.0,2412-153947-0000.flac,ok,ok,0.0,-33.17
+human_0386,Human Voice,librispeech,2412,THIS IS A MISTAKE THOUGH A PERFECTLY NATURAL ONE,3.225,16000,flac,CC BY 4.0,2412-153947-0001.flac,ok,ok,0.0,-31.64
+human_0387,Human Voice,librispeech,2412,ON MY RETURN I PURPOSELY AVOIDED LOOKING INTO IT UNTIL I HAD SENT BACK MY LAST REVISES TO THE PRINTER,6.595,16000,flac,CC BY 4.0,2412-153947-0002.flac,ok,ok,0.0,-28.37
+human_0388,Human Voice,librispeech,2412,THIS HOWEVER MAY NOT BE FOR THE COPYRIGHT WILL PROBABLY EXPIRE IN A LITTLE OVER TWELVE YEARS,5.185,16000,flac,CC BY 4.0,2412-153947-0016.flac,ok,ok,0.0,-27.94
+human_0389,Human Voice,librispeech,2412,NO ONE WHO IS HIMSELF HONEST WILL DOUBT MY BEING SO,3.72,16000,flac,CC BY 4.0,2412-153948-0002.flac,ok,ok,0.0,-27.21
+human_0390,Human Voice,librispeech,2412,I WAS DELIGHTED WITH THE COUNTRY AND THE MANNER OF LIFE,3.14,16000,flac,CC BY 4.0,2412-153948-0005.flac,ok,ok,0.0,-25.4
+human_0391,Human Voice,librispeech,2412,IT IS SURPRISING HOW SOON THE EYE BECOMES ACCUSTOMED TO MISSING TWENTY SHEEP OUT OF TWO OR THREE HUNDRED,5.815,16000,flac,CC BY 4.0,2412-153948-0008.flac,ok,ok,0.0,-27.87
+human_0392,Human Voice,librispeech,2412,IT WAS A MONOTONOUS LIFE BUT IT WAS VERY HEALTHY AND ONE DOES NOT MUCH MIND ANYTHING WHEN ONE IS WELL,5.995,16000,flac,CC BY 4.0,2412-153948-0009.flac,ok,ok,0.0,-27.77
+human_0393,Human Voice,librispeech,2412,THE COUNTRY WAS THE GRANDEST THAT CAN BE IMAGINED,2.915,16000,flac,CC BY 4.0,2412-153948-0010.flac,ok,ok,0.0,-28.74
+human_0394,Human Voice,librispeech,2412,EACH MUST CRY LOUDER AND WANDER FARTHER YET MAY LUCK BE WITH THEM BOTH THAT THEY MAY FIND THEIR OWN AT NIGHTFALL,6.17,16000,flac,CC BY 4.0,2412-153948-0012.flac,ok,ok,0.0,-26.95
+human_0395,Human Voice,librispeech,2428,FESTIVE YES,2.07,16000,flac,CC BY 4.0,2428-83699-0001.flac,ok,ok,0.0,-28.87
+human_0396,Human Voice,librispeech,2428,THE REPLY WAS WRITTEN IN A SPRAWLING FEMININE HAND IT WAS A LITTLE VAGUE,4.26,16000,flac,CC BY 4.0,2428-83699-0002.flac,ok,ok,0.0,-27.56
+human_0397,Human Voice,librispeech,2428,IT APPEARED THAT THE TERMS WOULD BE FIVE GUINEAS BUT THERE WAS NO MENTION OF THE LENGTH OF TIME WHICH THAT FEE WOULD COVER,6.265,16000,flac,CC BY 4.0,2428-83699-0003.flac,ok,ok,0.0,-29.01
+human_0398,Human Voice,librispeech,2428,NOW IT IS A REMARKABLE THING THAT I HAVE ALWAYS HAD AN EXTRAORDINARY PREDILECTION FOR THE NAME MADGE I DO NOT KNOW WHY,6.825,16000,flac,CC BY 4.0,2428-83699-0006.flac,ok,ok,0.0,-25.63
+human_0399,Human Voice,librispeech,2428,I HAVE NEVER KNOWN A MADGE AND YET FROM MY BOYHOOD UPWARD I HAVE DESIRED TO MEET ONE,5.71,16000,flac,CC BY 4.0,2428-83699-0007.flac,ok,ok,0.0,-28.18
+human_0400,Human Voice,librispeech,2428,I DID NOT EXPECT A PRINCELY ENTERTAINMENT,3.12,16000,flac,CC BY 4.0,2428-83699-0010.flac,ok,ok,0.0,-29.28
+human_0401,Human Voice,librispeech,2428,ALL NIGHT IT HAD BEEN BLOWING AND RAINING,2.575,16000,flac,CC BY 4.0,2428-83699-0011.flac,ok,ok,0.0,-26.63
+human_0402,Human Voice,librispeech,2428,I EVEN BOUGHT SOMETHING FOR MADGE I MEAN MISSUS WILSON,3.29,16000,flac,CC BY 4.0,2428-83699-0013.flac,ok,ok,0.0,-27.27
+human_0403,Human Voice,librispeech,2428,IT WAS A HORRIBLE JOURNEY,2.215,16000,flac,CC BY 4.0,2428-83699-0014.flac,ok,ok,0.0,-27.45
+human_0404,Human Voice,librispeech,2428,HE WAS IMPERVIOUS TO REASON,2.195,16000,flac,CC BY 4.0,2428-83699-0015.flac,ok,ok,0.0,-27.98
+human_0405,Human Voice,librispeech,251,HE WAS YOUNG NO SPEAR HAD TOUCHED HIM NO POISON LURKED IN HIS WINE,6.26,16000,flac,CC BY 4.0,251-118436-0000.flac,ok,ok,0.0,-23.21
+human_0406,Human Voice,librispeech,251,I TELL YOU IT IS NOT POISON SHE CRIED,3.725,16000,flac,CC BY 4.0,251-118436-0001.flac,ok,ok,0.0,-23.13
+human_0407,Human Voice,librispeech,251,SINCE HIS BIRTH HE HAS BEEN GUARDED SO CLOSELY THAT THE CLEVEREST POISONERS OF THE EAST COULD NOT REACH HIM,6.965,16000,flac,CC BY 4.0,251-118436-0002.flac,ok,ok,0.0,-22.38
+human_0408,Human Voice,librispeech,251,A LOW CONFUSED MOAN WANED FROM HIS MOUTH,3.325,16000,flac,CC BY 4.0,251-118436-0004.flac,ok,ok,0.0,-20.37
+human_0409,Human Voice,librispeech,251,THE MAN SHRUGGED HIS BROAD SHOULDERS AND TURNED BACK INTO THE ARABESQUE CHAMBER,5.31,16000,flac,CC BY 4.0,251-118436-0005.flac,ok,ok,0.0,-22.34
+human_0410,Human Voice,librispeech,251,THIS MAN WAS CLAD IN A BROWN CAMEL HAIR ROBE AND SANDALS AND A GREEN TURBAN WAS ON HIS HEAD,6.965,16000,flac,CC BY 4.0,251-118436-0006.flac,ok,ok,0.0,-22.28
+human_0411,Human Voice,librispeech,251,NOT UNTIL THE HEAVENS WERE IN THE PROPER ORDER COULD THEY PERFORM THIS NECROMANCY,5.45,16000,flac,CC BY 4.0,251-118436-0007.flac,ok,ok,0.0,-22.89
+human_0412,Human Voice,librispeech,251,WITH A LONG STAINED FINGERNAIL HE MAPPED THE CONSTELLATIONS ON THE MARBLE TILED FLOOR,6.23,16000,flac,CC BY 4.0,251-118436-0008.flac,ok,ok,0.0,-23.14
+human_0413,Human Voice,librispeech,251,POINT OF CONTACT INQUIRED THE OTHER,3.25,16000,flac,CC BY 4.0,251-118436-0010.flac,ok,ok,0.0,-26.32
+human_0414,Human Voice,librispeech,251,ALL DISCARDED PORTIONS OF THE HUMAN BODY STILL REMAIN PART OF IT ATTACHED TO IT BY INTANGIBLE CONNECTIONS,7.47,16000,flac,CC BY 4.0,251-118436-0011.flac,ok,ok,0.0,-24.15
+human_0415,Human Voice,librispeech,2803,THEIR FRIENDS DID THEIR BEST TO AMUSE THEM,3.53,16000,flac,CC BY 4.0,2803-154320-0002.flac,ok,ok,0.0,-25.55
+human_0416,Human Voice,librispeech,2803,THEIR MINDS WERE SO DISTRACTED AT THIS CHANGE OF ROUTE AS TO BE QUITE UNHINGED,6.475,16000,flac,CC BY 4.0,2803-154320-0003.flac,ok,ok,0.0,-26.43
+human_0417,Human Voice,librispeech,2803,HIS EYES WANDERED CEASELESSLY OVER THE BLANK HORIZON,4.77,16000,flac,CC BY 4.0,2803-154320-0005.flac,ok,ok,0.0,-24.24
+human_0418,Human Voice,librispeech,2803,WHAT THEN MY LORD,2.18,16000,flac,CC BY 4.0,2803-154320-0006.flac,ok,ok,0.0,-26.02
+human_0419,Human Voice,librispeech,2803,GOD KEEP US FROM SUCH A MEETING WHY JOHN,4.51,16000,flac,CC BY 4.0,2803-154320-0007.flac,ok,ok,0.0,-22.8
+human_0420,Human Voice,librispeech,2803,WE COULD NOT EVEN FLY FLY JOHN,3.59,16000,flac,CC BY 4.0,2803-154320-0008.flac,ok,ok,0.0,-29.53
+human_0421,Human Voice,librispeech,2803,YES MY LORD WE SHOULD TRY IN VAIN,2.765,16000,flac,CC BY 4.0,2803-154320-0009.flac,ok,ok,0.0,-23.83
+human_0422,Human Voice,librispeech,2803,WE WOULD FIGHT TO THE DEATH OF COURSE BUT AFTER THAT,4.01,16000,flac,CC BY 4.0,2803-154320-0010.flac,ok,ok,0.0,-21.45
+human_0423,Human Voice,librispeech,2803,THINK OF LADY GLENARVAN THINK OF MARY GRANT,4.28,16000,flac,CC BY 4.0,2803-154320-0011.flac,ok,ok,0.0,-23.94
+human_0424,Human Voice,librispeech,2803,SO THAT ON THAT SCORE THERE IS LITTLE OR NO DANGER,4.365,16000,flac,CC BY 4.0,2803-154320-0013.flac,ok,ok,0.0,-25.5
+human_0425,Human Voice,librispeech,2902,ONE WHO WRITES OF SUCH AN ERA LABOURS UNDER A TROUBLESOME DISADVANTAGE,4.8,16000,flac,CC BY 4.0,2902-9006-0000.flac,ok,ok,0.0,-26.21
+human_0426,Human Voice,librispeech,2902,THE VERY EMPERORS HAD ARRAYED THEMSELVES ON HER SIDE,3.8,16000,flac,CC BY 4.0,2902-9006-0004.flac,ok,ok,0.0,-23.43
+human_0427,Human Voice,librispeech,2902,BUT IF THE EMPERORS HAD BECOME CHRISTIAN THE EMPIRE HAD NOT,4.0,16000,flac,CC BY 4.0,2902-9006-0006.flac,ok,ok,0.0,-25.07
+human_0428,Human Voice,librispeech,2902,THE MENS SANA MUST HAVE A CORPUS SANUM TO INHABIT,4.17,16000,flac,CC BY 4.0,2902-9006-0010.flac,ok,ok,0.0,-28.54
+human_0429,Human Voice,librispeech,2902,AND THE NEW BLOOD AT THE ERA OF THIS STORY WAS AT HAND,4.325,16000,flac,CC BY 4.0,2902-9006-0011.flac,ok,ok,0.0,-27.58
+human_0430,Human Voice,librispeech,2902,TRIBE AFTER TRIBE WAS CROWDING DOWN TO THE ALPS AND TRAMPLING UPON EACH OTHER ON THE FRONTIERS OF THE EMPIRE,6.42,16000,flac,CC BY 4.0,2902-9006-0012.flac,ok,ok,0.0,-23.5
+human_0431,Human Voice,librispeech,2902,I CANNOT HOPE THAT THESE PAGES WILL BE ALTOGETHER FREE FROM ANACHRONISMS AND ERRORS,5.425,16000,flac,CC BY 4.0,2902-9006-0020.flac,ok,ok,0.0,-25.42
+human_0432,Human Voice,librispeech,2902,IF THEY HAVE CEASED TO GUIDE NATIONS THEY HAVE NOT CEASED TO SPEAK TO THEIR OWN ELECT,5.63,16000,flac,CC BY 4.0,2902-9008-0004.flac,ok,ok,0.0,-33.19
+human_0433,Human Voice,librispeech,2902,IF THEY HAVE CAST OFF THE VULGAR HERD THEY HAVE NOT CAST OFF HYPATIA,5.21,16000,flac,CC BY 4.0,2902-9008-0005.flac,ok,ok,0.0,-29.39
+human_0434,Human Voice,librispeech,2902,I TO BELIEVE AGAINST THE AUTHORITY OF PORPHYRY HIMSELF TOO IN EVIL EYES AND MAGIC,5.97,16000,flac,CC BY 4.0,2902-9008-0007.flac,ok,ok,0.0,-25.76
+human_0435,Human Voice,librispeech,3000,SHASTA RAMBLES AND MODOC MEMORIES,3.13,16000,flac,CC BY 4.0,3000-15664-0000.flac,ok,ok,0.0,-22.57
+human_0436,Human Voice,librispeech,3000,PERHAPS THE PROFESSION OF DOING GOOD MAY BE FULL BUT EVERY BODY SHOULD BE KIND AT LEAST TO HIMSELF,7.17,16000,flac,CC BY 4.0,3000-15664-0002.flac,ok,ok,0.0,-24.57
+human_0437,Human Voice,librispeech,3000,GO QUIETLY ALONE NO HARM WILL BEFALL YOU,4.67,16000,flac,CC BY 4.0,3000-15664-0003.flac,ok,ok,0.0,-25.23
+human_0438,Human Voice,librispeech,3000,BUT IT IS FAR BETTER TO GO AFOOT,2.885,16000,flac,CC BY 4.0,3000-15664-0004.flac,ok,ok,0.0,-22.74
+human_0439,Human Voice,librispeech,3000,ONLY A LITTLE FOOD WILL BE REQUIRED,2.55,16000,flac,CC BY 4.0,3000-15664-0006.flac,ok,ok,0.0,-20.04
+human_0440,Human Voice,librispeech,3000,THUS ONE SAUNTERS ON AND ON IN THE GLORIOUS RADIANCE IN UTTER PEACE AND FORGETFULNESS OF TIME,6.965,16000,flac,CC BY 4.0,3000-15664-0007.flac,ok,ok,0.0,-24.27
+human_0441,Human Voice,librispeech,3000,AT SUCH TIME ITS HEIGHT SEEMS MUCH LESS AS IF CROUCHING AND WEARY IT WERE TAKING REST,7.975,16000,flac,CC BY 4.0,3000-15664-0009.flac,ok,ok,0.0,-24.33
+human_0442,Human Voice,librispeech,3000,IN SETTING OUT FROM STRAWBERRY VALLEY BY BEARING OFF TO THE NORTHWESTWARD A FEW MILES YOU MAY SEE,7.205,16000,flac,CC BY 4.0,3000-15664-0014.flac,ok,ok,0.0,-21.73
+human_0443,Human Voice,librispeech,3000,THE LONG GRAY SLOPES LEADING UP TO THE GLACIER SEEM REMARKABLY SMOOTH AND UNBROKEN,5.65,16000,flac,CC BY 4.0,3000-15664-0018.flac,ok,ok,0.0,-24.58
+human_0444,Human Voice,librispeech,3000,HERE YOU STRIKE THE OLD EMIGRANT ROAD WHICH LEADS OVER THE LOW DIVIDE TO THE EASTERN SLOPES OF THE MOUNTAIN,6.47,16000,flac,CC BY 4.0,3000-15664-0022.flac,ok,ok,0.0,-21.49
+human_0445,Human Voice,librispeech,3081,YES AND A VERY RESPECTABLE ONE,2.83,16000,flac,CC BY 4.0,3081-166546-0002.flac,ok,ok,0.0,-33.47
+human_0446,Human Voice,librispeech,3081,THE LADY IS NOT THE MOTHER OF THE BOYS BUT THEIR AUNT,4.125,16000,flac,CC BY 4.0,3081-166546-0003.flac,ok,ok,0.0,-32.32
+human_0447,Human Voice,librispeech,3081,THE BOYS BELONG TO THE GENTLEMAN WHO IS A WIDOWER,3.575,16000,flac,CC BY 4.0,3081-166546-0004.flac,ok,ok,0.0,-32.85
+human_0448,Human Voice,librispeech,3081,GEORGE NODDED,2.02,16000,flac,CC BY 4.0,3081-166546-0005.flac,ok,ok,0.0,-39.32
+human_0449,Human Voice,librispeech,3081,THE BOYS LOOK WIDE AWAKE ENOUGH IF THE FATHER DOES NOT,3.775,16000,flac,CC BY 4.0,3081-166546-0006.flac,ok,ok,0.0,-30.81
+human_0450,Human Voice,librispeech,3081,DO THEY STILL INSIST THAT MISS CHALLONER WAS THE ONLY PERSON IN THE ROOM WITH THEM AT THIS TIME,5.655,16000,flac,CC BY 4.0,3081-166546-0007.flac,ok,ok,0.0,-30.91
+human_0451,Human Voice,librispeech,3081,HAVE YOU EVER THOUGHT THAT SHE MIGHT HAVE BEEN A SUICIDE,3.78,16000,flac,CC BY 4.0,3081-166546-0009.flac,ok,ok,0.0,-29.44
+human_0452,Human Voice,librispeech,3081,I KNOW IT SOUNDS FOOLISH BUT THE ALTERNATIVE IS SO IMPROBABLE,5.205,16000,flac,CC BY 4.0,3081-166546-0010.flac,ok,ok,0.0,-28.21
+human_0453,Human Voice,librispeech,3081,THE BOYS LOOK WIDE AWAKE ENOUGH BUT WHO CAN TELL I WOULD SOONER BELIEVE THAT,6.21,16000,flac,CC BY 4.0,3081-166546-0011.flac,ok,ok,0.0,-27.6
+human_0454,Human Voice,librispeech,3081,A MAN WAS LOOKING IN FROM THE CORRIDOR BEHIND AT THE FOUR PERSONS WE WERE JUST DISCUSSING,6.72,16000,flac,CC BY 4.0,3081-166546-0012.flac,ok,ok,0.0,-35.67
+human_0455,Human Voice,librispeech,3170,OUR SCANDALOUS PROCEEDINGS OFTEN EXPOSED US TO THE GREATEST DANGER,4.165,16000,flac,CC BY 4.0,3170-137482-0004.flac,ok,ok,0.0,-26.58
+human_0456,Human Voice,librispeech,3170,WE DID THE SAME WITH PHYSICIANS WHOM WE OFTEN SENT HALF DRESSED TO SOME NOBLEMAN WHO WAS ENJOYING EXCELLENT HEALTH,7.145,16000,flac,CC BY 4.0,3170-137482-0006.flac,ok,ok,0.0,-25.53
+human_0457,Human Voice,librispeech,3170,THIS IS THE AMUSING ADVENTURE WHICH CLOSED OUR EXPLOITS,3.83,16000,flac,CC BY 4.0,3170-137482-0008.flac,ok,ok,0.0,-25.75
+human_0458,Human Voice,librispeech,3170,IN EVERY ONE OF THE SEVENTY TWO PARISHES OF THE CITY OF VENICE THERE IS A LARGE PUBLIC HOUSE CALLED MAGAZZINO,7.62,16000,flac,CC BY 4.0,3170-137482-0009.flac,ok,ok,0.0,-22.9
+human_0459,Human Voice,librispeech,3170,WE TOOK OUR THREE PRISONERS TO A LARGE BOAT,2.985,16000,flac,CC BY 4.0,3170-137482-0012.flac,ok,ok,0.0,-24.3
+human_0460,Human Voice,librispeech,3170,WHERE IS MY HUSBAND,2.47,16000,flac,CC BY 4.0,3170-137482-0013.flac,ok,ok,0.0,-23.58
+human_0461,Human Voice,librispeech,3170,NEVER FEAR YOU SHALL SEE HIM AGAIN TO MORROW,3.52,16000,flac,CC BY 4.0,3170-137482-0014.flac,ok,ok,0.0,-23.42
+human_0462,Human Voice,librispeech,3170,TWO DAYS AFTERWARDS OUR NOCTURNAL ORGY BEGAN TO BE TALKED OF,4.625,16000,flac,CC BY 4.0,3170-137482-0016.flac,ok,ok,0.0,-24.76
+human_0463,Human Voice,librispeech,3170,I PICKED IT UP AND COMING UP TO HIM JUST AS HE WAS GOING DOWN THE STEPS I HANDED IT TO HIM,5.33,16000,flac,CC BY 4.0,3170-137482-0019.flac,ok,ok,0.0,-24.71
+human_0464,Human Voice,librispeech,3170,I TOLD HIM AND HE INSISTED UPON MY COMING WITH HIM IN THE GONDOLA SAYING THAT HE WOULD LEAVE ME AT MY HOUSE,7.33,16000,flac,CC BY 4.0,3170-137482-0020.flac,ok,ok,0.0,-25.33
+human_0465,Human Voice,librispeech,3536,NIGHT AFTER NIGHT HIS SLEEP HAD BEEN DISTURBED BY FEARS FOR HER WHEN ABROAD MORNING AFTER MORNING IT HAD BEEN BROKEN BY THE CLAMOUR OF HER RETURN,7.995,16000,flac,CC BY 4.0,3536-23268-0003.flac,ok,ok,0.0,-26.02
+human_0466,Human Voice,librispeech,3536,I HOPE MISS MILNER YOU PASS THIS EVENING AT HOME,3.13,16000,flac,CC BY 4.0,3536-23268-0004.flac,ok,ok,0.0,-25.78
+human_0467,Human Voice,librispeech,3536,I THOUGHT MISS MILNER YOU GAVE ME YOUR WORD THAT YOU WOULD PASS THIS EVENING AT HOME,4.93,16000,flac,CC BY 4.0,3536-23268-0005.flac,ok,ok,0.0,-24.06
+human_0468,Human Voice,librispeech,3536,YES INDEED AND I BELIEVE IT IS RIGHT THAT I SHOULD KEEP MY FIRST PROMISE IS IT NOT,5.3,16000,flac,CC BY 4.0,3536-23268-0006.flac,ok,ok,0.0,-27.48
+human_0469,Human Voice,librispeech,3536,MISS MILNER YOU SHALL NOT LEAVE THE HOUSE THIS EVENING SIR,4.315,16000,flac,CC BY 4.0,3536-23268-0009.flac,ok,ok,0.0,-22.35
+human_0470,Human Voice,librispeech,3536,AND HE WALKED IMMEDIATELY OUT OF THE APARTMENT BY ANOTHER DOOR,3.905,16000,flac,CC BY 4.0,3536-23268-0010.flac,ok,ok,0.0,-23.93
+human_0471,Human Voice,librispeech,3536,IT WAS NOT FROM ANY REAL CAUSE OF GRIEF THAT SHE WEPT BUT THERE WAS A MAGNETIC QUALITY IN TEARS WHICH ALWAYS ATTRACTED HER'S,7.255,16000,flac,CC BY 4.0,3536-23268-0012.flac,ok,ok,0.0,-26.19
+human_0472,Human Voice,librispeech,3536,IF YOU THINK SO MADAM I SEE NOTHING THAT SHOULD PREVENT ME NOW,3.5,16000,flac,CC BY 4.0,3536-23268-0014.flac,ok,ok,0.0,-24.57
+human_0473,Human Voice,librispeech,3536,NIECE I COMMAND YOU NOT TO STIR OUT OF THIS ROOM THIS EVENING,3.95,16000,flac,CC BY 4.0,3536-23268-0015.flac,ok,ok,0.0,-23.8
+human_0474,Human Voice,librispeech,3536,MISS WOODLEY THOUGHT IT HER DUTY TO BE MUTE AND NOW THE GINGLE OF A TEA SPOON WAS LIKE A DEEP TONED BELL ALL WAS SO QUIET,7.585,16000,flac,CC BY 4.0,3536-23268-0018.flac,ok,ok,0.0,-25.07
+human_0475,Human Voice,librispeech,3576,WHO IS TOUCHING ME AND UNTRUSSING ME,2.51,16000,flac,CC BY 4.0,3576-138058-0003.flac,ok,ok,0.0,-21.29
+human_0476,Human Voice,librispeech,3576,HOW NOW TRAITOR EXCLAIMED DON QUIXOTE,3.945,16000,flac,CC BY 4.0,3576-138058-0006.flac,ok,ok,0.0,-21.78
+human_0477,Human Voice,librispeech,3576,DOST THOU REVOLT AGAINST THY MASTER AND NATURAL LORD,3.55,16000,flac,CC BY 4.0,3576-138058-0007.flac,ok,ok,0.0,-20.37
+human_0478,Human Voice,librispeech,3576,DOST THOU RISE AGAINST HIM WHO GIVES THEE HIS BREAD,3.86,16000,flac,CC BY 4.0,3576-138058-0008.flac,ok,ok,0.0,-19.76
+human_0479,Human Voice,librispeech,3576,DON QUIXOTE DID SO AND ASKED HIM WHAT HAD HAPPENED TO HIM AND WHAT HE WAS AFRAID OF,5.48,16000,flac,CC BY 4.0,3576-138058-0012.flac,ok,ok,0.0,-21.98
+human_0480,Human Voice,librispeech,3576,SANCHO REPLIED THAT ALL THE TREES WERE FULL OF MEN'S FEET AND LEGS,4.715,16000,flac,CC BY 4.0,3576-138058-0013.flac,ok,ok,0.0,-20.52
+human_0481,Human Voice,librispeech,3576,IN A WORD HE PLEDGED HIMSELF TO BE MINE AND I PROMISED TO BE HIS WITHOUT CARRYING MATTERS ANY FURTHER,7.32,16000,flac,CC BY 4.0,3576-138058-0018.flac,ok,ok,0.0,-22.59
+human_0482,Human Voice,librispeech,3576,THEY MADE HASTE TO OVERTAKE THEM WHICH AS THE PARTY MOVED SLOWLY THEY WERE ABLE TO DO WITH EASE,6.18,16000,flac,CC BY 4.0,3576-138058-0021.flac,ok,ok,0.0,-22.6
+human_0483,Human Voice,librispeech,3576,CRUEL RECKLESS WOMAN SHE CRIED HOW EASILY WERT THOU MOVED TO CARRY OUT A THOUGHT SO WICKED,7.525,16000,flac,CC BY 4.0,3576-138058-0025.flac,ok,ok,0.0,-19.08
+human_0484,Human Voice,librispeech,3576,SANCHO SAID THEY HAD BUT THAT THREE KERCHIEFS THAT WERE WORTH THREE CITIES WERE MISSING,6.905,16000,flac,CC BY 4.0,3576-138058-0030.flac,ok,ok,0.0,-22.75
+human_0485,Human Voice,librispeech,3752,I'M NOT TO GO IN THERE SAYS THE EX BANK CLERK DRAWING BACK IN DISMAY FROM THE CLOUD OF FOUL FACES WHICH LOWERED UPON HIM,7.21,16000,flac,CC BY 4.0,3752-4943-0002.flac,ok,ok,0.0,-23.06
+human_0486,Human Voice,librispeech,3752,WHAT IS HE MORE THAN ANYBODY ELSE SAID THE WRETCHED MAN TO HIMSELF AS HE HUGGED HIS MISERY CLOSE,6.25,16000,flac,CC BY 4.0,3752-4943-0003.flac,ok,ok,0.0,-21.31
+human_0487,Human Voice,librispeech,3752,A PRISONER REFRACTORY YOUR REVERENCE SAID THE WATCHMAN,3.105,16000,flac,CC BY 4.0,3752-4943-0005.flac,ok,ok,0.0,-23.08
+human_0488,Human Voice,librispeech,3752,WANTS TO COME OUT MISTER NORTH,2.655,16000,flac,CC BY 4.0,3752-4943-0006.flac,ok,ok,0.0,-22.89
+human_0489,Human Voice,librispeech,3752,AND BEAT ON THE BARS WITH WHITE AND SWEATING HANDS,3.76,16000,flac,CC BY 4.0,3752-4943-0008.flac,ok,ok,0.0,-23.93
+human_0490,Human Voice,librispeech,3752,I ORDER YOU SIR NORTH CRIED INDIGNANT,3.595,16000,flac,CC BY 4.0,3752-4943-0009.flac,ok,ok,0.0,-21.23
+human_0491,Human Voice,librispeech,3752,VERY SORRY YOUR REVERENCE BUT YOUR REVERENCE KNOWS THAT I DAREN'T DO SUCH A THING,5.08,16000,flac,CC BY 4.0,3752-4943-0010.flac,ok,ok,0.0,-21.95
+human_0492,Human Voice,librispeech,3752,OH YOU MINISTERS OF CHRIST WOLVES IN SHEEP'S CLOTHING YOU SHALL BE JUDGED FOR THIS,6.97,16000,flac,CC BY 4.0,3752-4943-0011.flac,ok,ok,0.0,-21.03
+human_0493,Human Voice,librispeech,3752,LET HIM OUT CRIED NORTH AGAIN STAMPING HIS FOOT,3.4,16000,flac,CC BY 4.0,3752-4943-0012.flac,ok,ok,0.0,-21.02
+human_0494,Human Voice,librispeech,3752,THERE'S MORE TROUBLE WITH YOU BLOODY ARISTOCRATS THAN ENOUGH LIE QUIET,5.535,16000,flac,CC BY 4.0,3752-4943-0013.flac,ok,ok,0.0,-20.4
+human_0495,Human Voice,librispeech,3853,SO CHRISTIE TURNED A DEAF EAR TO HER PROPHETIC SOUL AND GAVE HERSELF UP TO THE BLISSFUL HOLIDAY THAT HAD COME AT LAST,7.665,16000,flac,CC BY 4.0,3853-163249-0002.flac,ok,ok,0.0,-23.36
+human_0496,Human Voice,librispeech,3853,NOTHING CAN SURPRISE ME NOW I'M PREPARED FOR ANY THING EVEN THE SIGHT OF MY QUAKERISH LOVER DANCING A JIG,6.85,16000,flac,CC BY 4.0,3853-163249-0003.flac,ok,ok,0.0,-21.96
+human_0497,Human Voice,librispeech,3853,I FEEL LIKE A BOY OUT OF SCHOOL OR RATHER A MAN OUT OF PRISON AND MUST ENJOY MY LIBERTY IN SOME WAY,5.85,16000,flac,CC BY 4.0,3853-163249-0004.flac,ok,ok,0.0,-20.25
+human_0498,Human Voice,librispeech,3853,I HOPE YOU'LL LIKE HIM BETTER THAN THE FROST BITTEN OLD DAVID YOU FIRST KNEW AND WERE KIND ENOUGH TO LOVE,5.5,16000,flac,CC BY 4.0,3853-163249-0007.flac,ok,ok,0.0,-21.31
+human_0499,Human Voice,librispeech,3853,MOTHER SAYS I'VE GONE BACK TO THE TIME BEFORE WE LOST LETTY AND I SOMETIMES FEEL AS IF I HAD,5.85,16000,flac,CC BY 4.0,3853-163249-0008.flac,ok,ok,0.0,-20.54
+human_0500,Human Voice,librispeech,3853,IN THAT CASE YOU WILL FIND ME A PROUD IMPETUOUS AMBITIOUS FELLOW CHRISTIE AND HOW WILL THAT SUIT,5.79,16000,flac,CC BY 4.0,3853-163249-0009.flac,ok,ok,0.0,-20.98
+human_0501,Human Voice,librispeech,3853,I SHALL WAIT FOR TIME TO SHOW,2.26,16000,flac,CC BY 4.0,3853-163249-0011.flac,ok,ok,0.0,-21.41
+human_0502,Human Voice,librispeech,3853,TO NO HOME IN THE LAND DID THE GREAT TROUBLE BRING A MORE SUDDEN CHANGE THAN THE LITTLE COTTAGE IN THE LANE,6.115,16000,flac,CC BY 4.0,3853-163249-0013.flac,ok,ok,0.0,-22.5
+human_0503,Human Voice,librispeech,3853,IT IS TERRIBLE AND YET GLORIOUS,2.3,16000,flac,CC BY 4.0,3853-163249-0015.flac,ok,ok,0.0,-19.91
+human_0504,Human Voice,librispeech,3853,BENNET WILL TAKE THE GARDEN AND GREEN HOUSE OFF MY HANDS THIS AUTUMN FOR A YEAR OR LONGER IF I LIKE,5.8,16000,flac,CC BY 4.0,3853-163249-0019.flac,ok,ok,0.0,-13.69
+human_0505,Human Voice,librispeech,422,WE TRUTHFUL ONES THE NOBILITY IN ANCIENT GREECE CALLED THEMSELVES,4.475,16000,flac,CC BY 4.0,422-122949-0002.flac,ok,ok,0.0,-23.65
+human_0506,Human Voice,librispeech,422,HE HONOURS WHATEVER HE RECOGNIZES IN HIMSELF SUCH MORALITY EQUALS SELF GLORIFICATION,6.985,16000,flac,CC BY 4.0,422-122949-0004.flac,ok,ok,0.0,-23.23
+human_0507,Human Voice,librispeech,422,WHAT WILL THE MORAL PHILOSOPHERS WHO APPEAR AT THIS TIME HAVE TO PREACH,5.015,16000,flac,CC BY 4.0,422-122949-0016.flac,ok,ok,0.0,-24.64
+human_0508,Human Voice,librispeech,422,THIS IS THE PROBLEM OF RACE,2.19,16000,flac,CC BY 4.0,422-122949-0017.flac,ok,ok,0.0,-22.3
+human_0509,Human Voice,librispeech,422,AND WHOEVER THOU ART WHAT IS IT THAT NOW PLEASES THEE,3.665,16000,flac,CC BY 4.0,422-122949-0028.flac,ok,ok,0.0,-27.26
+human_0510,Human Voice,librispeech,422,ONLY NAME IT WHATEVER I HAVE I OFFER THEE,2.915,16000,flac,CC BY 4.0,422-122949-0029.flac,ok,ok,0.0,-24.21
+human_0511,Human Voice,librispeech,422,BUT YOU MISUNDERSTAND HIM WHEN YOU COMPLAIN ABOUT IT,2.94,16000,flac,CC BY 4.0,422-122949-0030.flac,ok,ok,0.0,-26.2
+human_0512,Human Voice,librispeech,422,THERE MUST BE A SORT OF REPUGNANCE IN ME TO BELIEVE ANYTHING DEFINITE ABOUT MYSELF IS THERE PERHAPS SOME ENIGMA THEREIN,6.86,16000,flac,CC BY 4.0,422-122949-0031.flac,ok,ok,0.0,-25.69
+human_0513,Human Voice,librispeech,422,I DO NOT KNOW HE SAID HESITATINGLY PERHAPS THE HARPIES HAVE FLOWN OVER MY TABLE,5.555,16000,flac,CC BY 4.0,422-122949-0033.flac,ok,ok,0.0,-25.85
+human_0514,Human Voice,librispeech,422,AND TO CHOOSE FOR COMPANY THAT ROGUISH AND CHEERFUL VICE POLITENESS,4.695,16000,flac,CC BY 4.0,422-122949-0035.flac,ok,ok,0.0,-24.01
+human_0515,Human Voice,librispeech,5338,THE HOUSES SEEMED MISERABLE IN THE EXTREME ESPECIALLY TO AN EYE ACCUSTOMED TO THE SMILING NEATNESS OF ENGLISH COTTAGES,7.605,16000,flac,CC BY 4.0,5338-24615-0001.flac,ok,ok,0.0,-25.09
+human_0516,Human Voice,librispeech,5338,NEITHER DID THE FRONT INDICATE ABSOLUTE SECURITY FROM DANGER,4.255,16000,flac,CC BY 4.0,5338-24615-0009.flac,ok,ok,0.0,-25.72
+human_0517,Human Voice,librispeech,5338,STABLES AND OTHER OFFICES OCCUPIED ANOTHER SIDE OF THE SQUARE,3.89,16000,flac,CC BY 4.0,5338-24615-0010.flac,ok,ok,0.0,-25.55
+human_0518,Human Voice,librispeech,5338,TWO BATTLEMENTED WALLS ONE OF WHICH FACED THE AVENUE AND THE OTHER DIVIDED THE COURT FROM THE GARDEN COMPLETED THE INCLOSURE,6.93,16000,flac,CC BY 4.0,5338-24615-0011.flac,ok,ok,0.0,-25.16
+human_0519,Human Voice,librispeech,5338,THIS WORK OF ART WAS THE WONDER OF THE COUNTRY TEN MILES ROUND,4.3,16000,flac,CC BY 4.0,5338-24615-0012.flac,ok,ok,0.0,-23.74
+human_0520,Human Voice,librispeech,5338,CHAPTER THIRTY THREE A CONFIDANT,3.45,16000,flac,CC BY 4.0,5338-24640-0000.flac,ok,ok,0.0,-25.08
+human_0521,Human Voice,librispeech,5338,MISTER MORTON SEEMED PARTICULARLY STRUCK WITH THE ACCOUNT OF WAVERLEY'S VISIT TO DONALD BEAN LEAN,6.42,16000,flac,CC BY 4.0,5338-24640-0003.flac,ok,ok,0.0,-28.69
+human_0522,Human Voice,librispeech,5338,IT HAD NO ORNAMENTATION BEING EXCEEDINGLY PLAIN IN APPEARANCE,4.55,16000,flac,CC BY 4.0,5338-284437-0000.flac,ok,ok,0.0,-25.93
+human_0523,Human Voice,librispeech,5338,WHAT THAT LITTLE CABIN,2.785,16000,flac,CC BY 4.0,5338-284437-0002.flac,ok,ok,0.0,-25.82
+human_0524,Human Voice,librispeech,5338,EXCLAIMED TROT OF COURSE,2.73,16000,flac,CC BY 4.0,5338-284437-0003.flac,ok,ok,0.0,-30.19
