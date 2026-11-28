@@ -11,9 +11,9 @@ import librosa
 import matplotlib.pyplot as plt
 import numpy as np
 import streamlit as st
+import keras
+from keras import layers
 import tensorflow as tf
-from tensorflow import keras
-from tensorflow.keras import layers
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_CONFIG_PATH = PROJECT_ROOT / "model" / "preproc_config.json"
