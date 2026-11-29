@@ -1,0 +1,49 @@
+{
+  "SR": 16000,
+  "DURATION": 4.0,
+  "N_SAMPLES": 64000,
+  "N_FFT": 1024,
+  "HOP_LENGTH": 500,
+  "N_MELS": 128,
+  "FMAX": 8000,
+  "N_FRAMES": 128,
+  "TOP_DB_TRIM": 30,
+  "MIN_DUR_SEC": 1.0,
+  "NORM_METHOD": "per_utterance_cmvn",
+  "architecture": "16x16_audio_caformer",
+  "monitor_metric": "val_auc",
+  "best_run": "M3_seed42",
+  "best_seed": 42,
+  "best_val_auc": 0.9902372311006279,
+  "best_val_loss": 0.2389109879732132,
+  "best_model_relpath": "model/convnext_attention_hybrid.keras",
+  "ensemble_enabled": true,
+  "ensemble_model_relpaths": [
+    "model/m3_seed42.keras",
+    "model/m3_seed102.keras",
+    "model/m3_seed202.keras"
+  ],
+  "ensemble_seeds": [
+    42,
+    102,
+    202
+  ],
+  "decision_threshold": 0.3571,
+  "single_seed_threshold": 0.2143,
+  "temperature_T": 0.7522,
+  "calibrated_threshold": 0.314,
+  "borderline_margin": 0.08,
+  "sliding_window_max_chunks": 5,
+  "TRAIN_CFG": {
+    "batch_size": 32,
+    "max_epochs": 35,
+    "patience": 7,
+    "lr": 0.0005,
+    "warmup_epochs": 3,
+    "min_lr_alpha": 0.01,
+    "weight_decay": 0.02,
+    "dropout": 0.3,
+    "attn_dropout": 0.15,
+    "label_smoothing": 0.05
+  }
+}

@@ -1,5 +1,9 @@
-@"
 desktop.ini
 __pycache__/
 *.pyc
-"@ | Set-Content -Encoding UTF8 .gitignore
+*.pyo
+.DS_Store
+.vscode/
+.env
+venv/
+.venv/
