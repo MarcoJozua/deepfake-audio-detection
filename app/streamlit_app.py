@@ -572,10 +572,24 @@ def main():
             "3. Hasil klasifikasi dan audit **Grad-CAM** akan muncul otomatis."
         )
         st.divider()
+        mic_threshold = st.slider(
+            "Sensitivitas Mikrofon (Ambang Manusia min.)",
+            min_value=0.30,
+            max_value=0.80,
+            value=0.50,
+            step=0.02,
+            help=(
+                "Untuk rekaman mikrofon, ambang default 0.50 (atau lebih tinggi) membantu "
+                "menangkap audio AI yang melemah akibat speaker/ruangan. "
+                "File unggahan tetap memakai ambang terkalibrasi model."
+            ),
+        )
+        st.divider()
         st.markdown(
             f"- **Mode Aktif:** `{mode_label}`\n"
             f"- **Temperature Scaling:** `T = {temperature_T:.4f}`\n"
-            f"- **Ambang Terkalibrasi:** `{thr_cal:.3f}`\n"
+            f"- **Ambang Upload:** `{thr_cal:.3f}`\n"
+            f"- **Ambang Mikrofon:** `{mic_threshold:.3f}`\n"
             f"- **Zona Ragu:** `±{margin:.2f}`"
         )
         st.divider()
@@ -596,6 +610,11 @@ def main():
         if hasattr(st, "audio_input"):
             recorded = st.audio_input(
                 "Tekan ikon mikrofon untuk mulai/berhenti merekam suara",
+                sample_rate=48000,
+            )
+            st.caption(
+                "💡 Catatan: Jika memutar audio AI dari speaker ke mikrofon, noise ruangan & peredam "
+                "noise browser dapat melemahkan sinyal AI. Anda bisa menaikkan **Sensitivitas Mikrofon** di sidebar kiri."
             )
         else:
             recorded = None
@@ -669,8 +688,9 @@ def main():
 
             _, p_human = predict_ensemble_calibrated(models, mel_windows, temperature_T=temperature_T)
             p_ai = 1.0 - p_human
-            is_human = p_human >= thr_cal
-            is_borderline = abs(p_human - thr_cal) <= margin
+            thr_active = mic_threshold if active_source == "record" else thr_cal
+            is_human = p_human >= thr_active
+            is_borderline = abs(p_human - thr_active) <= margin
             pred_class = 1 if is_human else 0
 
         if is_borderline:
@@ -720,7 +740,7 @@ def main():
         c1, c2, c3 = st.columns(3)
         c1.metric("Prob. Manusia", f"{p_human * 100:.1f}%")
         c2.metric("Prob. AI / Deepfake", f"{p_ai * 100:.1f}%")
-        c3.metric("Ambang Terkalibrasi", f"{thr_cal:.3f}")
+        c3.metric("Ambang Aktif" if active_source == "record" else "Ambang Terkalibrasi", f"{thr_active:.3f}")
 
         with st.expander("🔍 Detail Audit Teknis (Waveform, Log-Mel Spectrogram, & Grad-CAM 16x16)"):
             x_center = center_mel[np.newaxis, ...].astype(np.float32)
