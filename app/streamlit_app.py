@@ -36,10 +36,145 @@ MIN_DUR_SEC = 1.0
 SILENT_PEAK_THR = 1e-4
 
 st.set_page_config(
-    page_title="Deteksi Suara Deepfake (ConvNeXt-Self-Attention)",
+    page_title="Deteksi Suara Deepfake | ConvNeXt–Self-Attention",
     page_icon="🎙️",
     layout="centered",
+    initial_sidebar_state="collapsed",
 )
+
+
+def inject_custom_css() -> None:
+    """Menambahkan styling CSS modern untuk tampilan aplikasi yang lebih rapi dan responsif."""
+    st.markdown(
+        """
+        <style>
+        .block-container {
+            max-width: 900px;
+            padding-top: 2rem;
+            padding-bottom: 3rem;
+        }
+        .hero-card {
+            background: linear-gradient(135deg, rgba(37, 99, 235, 0.14), rgba(124, 58, 237, 0.12));
+            border: 1px solid rgba(128, 128, 128, 0.22);
+            border-radius: 18px;
+            padding: 1.5rem 1.75rem;
+            margin-bottom: 1.25rem;
+        }
+        .hero-badge {
+            display: inline-block;
+            font-size: 0.75rem;
+            font-weight: 600;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+            padding: 0.25rem 0.7rem;
+            border-radius: 999px;
+            background: rgba(59, 130, 246, 0.18);
+            color: #60a5fa;
+            border: 1px solid rgba(96, 165, 250, 0.35);
+            margin-bottom: 0.6rem;
+        }
+        .hero-title {
+            font-size: 2rem;
+            font-weight: 800;
+            line-height: 1.2;
+            margin: 0 0 0.45rem 0;
+        }
+        .hero-subtitle {
+            font-size: 0.95rem;
+            opacity: 0.85;
+            margin: 0 0 0.9rem 0;
+            line-height: 1.5;
+        }
+        .pill-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+        .info-pill {
+            font-size: 0.78rem;
+            padding: 0.28rem 0.7rem;
+            border-radius: 999px;
+            background: rgba(128, 128, 128, 0.12);
+            border: 1px solid rgba(128, 128, 128, 0.22);
+        }
+        .verdict-card {
+            border-radius: 16px;
+            padding: 1.35rem 1.5rem;
+            margin: 1rem 0 1.1rem 0;
+            border: 1px solid rgba(128, 128, 128, 0.22);
+        }
+        .verdict-human {
+            background: linear-gradient(135deg, rgba(16, 185, 129, 0.14), rgba(5, 150, 105, 0.06));
+            border-color: rgba(16, 185, 129, 0.45);
+        }
+        .verdict-ai {
+            background: linear-gradient(135deg, rgba(239, 68, 68, 0.15), rgba(220, 38, 38, 0.06));
+            border-color: rgba(239, 68, 68, 0.45);
+        }
+        .verdict-warn {
+            background: linear-gradient(135deg, rgba(245, 158, 11, 0.16), rgba(217, 119, 6, 0.06));
+            border-color: rgba(245, 158, 11, 0.45);
+        }
+        .verdict-label {
+            font-size: 0.78rem;
+            font-weight: 700;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            opacity: 0.85;
+            margin-bottom: 0.25rem;
+        }
+        .verdict-title {
+            font-size: 1.45rem;
+            font-weight: 800;
+            margin: 0 0 0.35rem 0;
+        }
+        .verdict-desc {
+            font-size: 0.92rem;
+            opacity: 0.9;
+            margin: 0 0 0.9rem 0;
+        }
+        .prob-bar-wrap {
+            width: 100%;
+            height: 10px;
+            border-radius: 999px;
+            background: rgba(128, 128, 128, 0.22);
+            overflow: hidden;
+            display: flex;
+        }
+        .prob-bar-human {
+            background: linear-gradient(90deg, #10b981, #34d399);
+            height: 100%;
+        }
+        .prob-bar-ai {
+            background: linear-gradient(90deg, #f87171, #ef4444);
+            height: 100%;
+        }
+        .prob-bar-legend {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.82rem;
+            font-weight: 600;
+            margin-top: 0.4rem;
+            opacity: 0.9;
+        }
+        div[data-testid="stMetric"] {
+            background: rgba(128, 128, 128, 0.07);
+            border: 1px solid rgba(128, 128, 128, 0.18);
+            border-radius: 14px;
+            padding: 0.85rem 1rem;
+        }
+        .stTabs [data-baseweb="tab-list"] {
+            gap: 0.5rem;
+        }
+        .stTabs [data-baseweb="tab"] {
+            border-radius: 10px 10px 0 0;
+            padding: 0.55rem 1.1rem;
+            font-weight: 600;
+        }
+        </style>
+        """,
+        unsafe_allow_html=True,
+    )
 
 
 # ===== Custom Layers Keras (100% identik dengan CELL 4.2 notebook pelatihan) =====
@@ -389,11 +524,7 @@ def compute_gradcam(
 
 
 def main():
-    st.title("🎙️ Deteksi Suara Deepfake")
-    st.caption(
-        "Model 16x16 Hybrid ConvNeXt-Self-Attention Berbasis Mel-Spectrogram (128x128) — "
-        "Proyek Akhir IS794 Deep Learning, Kelompok 3, Universitas Multimedia Nusantara."
-    )
+    inject_custom_css()
 
     cfg = load_preproc_config()
     model_paths = resolve_model_paths(cfg)
@@ -411,23 +542,116 @@ def main():
     thr_cal = float(cfg.get("calibrated_threshold", thr_raw)) if is_ensemble else thr_raw
     margin = float(cfg.get("borderline_margin", 0.08))
 
-    uploaded = st.file_uploader(
-        "Unggah rekaman suara (.wav, .mp3, .flac, .ogg, .m4a)",
-        type=["wav", "mp3", "flac", "ogg", "m4a"],
+    mode_label = f"3-Seed Ensemble M3 ({len(models)} model)" if is_ensemble else model_paths[0].name
+
+    st.markdown(
+        f"""
+        <div class="hero-card">
+            <div class="hero-badge">IS794 Deep Learning • Kelompok 3 UMN</div>
+            <h1 class="hero-title">🎙️ Deteksi Suara Deepfake</h1>
+            <p class="hero-subtitle">
+                Analisis keaslian suara ucapan berbasis <b>Log-Mel Spectrogram (128×128)</b>
+                menggunakan arsitektur <b>16×16 Hybrid ConvNeXt–Self-Attention</b>.
+            </p>
+            <div class="pill-row">
+                <span class="info-pill">🧠 {mode_label}</span>
+                <span class="info-pill">🎚️ 16 kHz Mono • 4 dtk/jendela</span>
+                <span class="info-pill">🔍 Grad-CAM 16×16</span>
+            </div>
+        </div>
+        """,
+        unsafe_allow_html=True,
     )
 
-    if uploaded is None:
+    with st.sidebar:
+        st.header("ℹ️ Panduan & Info Model")
+        st.markdown(
+            "**Cara Menggunakan:**\n"
+            "1. Pilih tab **Unggah File Audio** atau **Rekam Suara**.\n"
+            "2. Pastikan ada ucapan aktif minimal **1 detik** (disarankan Bahasa Inggris).\n"
+            "3. Hasil klasifikasi dan audit **Grad-CAM** akan muncul otomatis."
+        )
+        st.divider()
+        st.markdown(
+            f"- **Mode Aktif:** `{mode_label}`\n"
+            f"- **Temperature Scaling:** `T = {temperature_T:.4f}`\n"
+            f"- **Ambang Terkalibrasi:** `{thr_cal:.3f}`\n"
+            f"- **Zona Ragu:** `±{margin:.2f}`"
+        )
+        st.divider()
+        st.caption(
+            "Alat bantu skrining awal untuk ucapan pita lebar 16 kHz. "
+            "Rekaman telepon 8 kHz atau noise ekstrem dapat memengaruhi akurasi."
+        )
+
+    tab_upload, tab_record = st.tabs(["📁 Unggah File Audio", "🎤 Rekam Suara"])
+
+    with tab_upload:
+        uploaded = st.file_uploader(
+            "Unggah rekaman suara (.wav, .mp3, .flac, .ogg, .m4a)",
+            type=["wav", "mp3", "flac", "ogg", "m4a"],
+        )
+
+    with tab_record:
+        if hasattr(st, "audio_input"):
+            recorded = st.audio_input(
+                "Tekan ikon mikrofon untuk mulai/berhenti merekam suara",
+            )
+        else:
+            recorded = None
+            st.warning(
+                "Fitur rekam suara membutuhkan **Streamlit >= 1.40.0**. "
+                "Jalankan `pip install -U streamlit>=1.40.0` untuk mengaktifkannya."
+            )
+
+    # Tentukan sumber audio aktif berdasarkan interaksi terbaru pengguna
+    upload_id = getattr(uploaded, "file_id", None) or ((uploaded.name, uploaded.size) if uploaded is not None else None)
+    record_id = getattr(recorded, "file_id", None) or ((recorded.name, recorded.size) if recorded is not None else None)
+
+    if upload_id != st.session_state.get("last_upload_id"):
+        st.session_state["last_upload_id"] = upload_id
+        if upload_id is not None:
+            st.session_state["active_source"] = "upload"
+
+    if record_id != st.session_state.get("last_record_id"):
+        st.session_state["last_record_id"] = record_id
+        if record_id is not None:
+            st.session_state["active_source"] = "record"
+
+    active_source = st.session_state.get("active_source")
+    if active_source == "record" and recorded is not None:
+        audio_input_file = recorded
+        source_label = "🎤 Rekaman Mikrofon"
+    elif active_source == "upload" and uploaded is not None:
+        audio_input_file = uploaded
+        source_label = f"📁 {uploaded.name}"
+    elif recorded is not None:
+        audio_input_file = recorded
+        source_label = "🎤 Rekaman Mikrofon"
+        active_source = "record"
+    elif uploaded is not None:
+        audio_input_file = uploaded
+        source_label = f"📁 {uploaded.name}"
+        active_source = "upload"
+    else:
+        audio_input_file = None
+        source_label = None
+
+    if audio_input_file is None:
         st.info(
-            "Unggah file audio ucapan berbahasa Inggris (minimal 1 detik ucapan aktif). "
+            "Unggah file audio atau rekam suara langsung berbahasa Inggris (minimal 1 detik ucapan aktif). "
             f"Mode aktif: **{'3-Seed Ensemble (M3)' if is_ensemble else model_paths[0].name}**."
         )
         return
 
-    st.audio(uploaded)
-    suffix = Path(uploaded.name).suffix.lower() or ".wav"
+    st.caption(f"Sumber audio aktif: **{source_label}**")
+    if active_source == "upload":
+        st.audio(audio_input_file)
+
+    suffix = Path(audio_input_file.name).suffix.lower() or ".wav"
 
     with tempfile.NamedTemporaryFile(delete=False, suffix=suffix) as tmp:
-        tmp.write(uploaded.getvalue())
+        tmp.write(audio_input_file.getvalue())
         tmp_path = tmp.name
 
     try:
@@ -450,15 +674,48 @@ def main():
             pred_class = 1 if is_human else 0
 
         if is_borderline:
-            st.warning(
-                f"**Hasil Skrining: Perlu Verifikasi Tambahan (Zona Ragu)** — "
-                f"Skor mendekati ambang batas (Manusia: **{p_human * 100:.1f}%**, AI: **{p_ai * 100:.1f}%**). "
+            verdict_cls = "verdict-warn"
+            verdict_badge = "⚠️ Zona Ragu • Perlu Verifikasi"
+            verdict_title = "Perlu Verifikasi Tambahan"
+            verdict_desc = (
+                "Skor probabilitas berada dekat ambang batas keputusan. "
                 "Lakukan konfirmasi ulang langsung kepada pemilik suara."
             )
         elif is_human:
-            st.success(f"**Hasil Deteksi: Suara Manusia Asli (Human Voice)** — Probabilitas Manusia: **{p_human * 100:.1f}%**")
+            verdict_cls = "verdict-human"
+            verdict_badge = "✅ Terverifikasi Asli"
+            verdict_title = "Suara Manusia Asli (Human Voice)"
+            verdict_desc = (
+                f"Model mendeteksi karakteristik vokal alami manusia dengan tingkat keyakinan "
+                f"<b>{p_human * 100:.1f}%</b>."
+            )
         else:
-            st.error(f"**Hasil Deteksi: Terindikasi Suara AI / Deepfake** — Probabilitas AI: **{p_ai * 100:.1f}%**")
+            verdict_cls = "verdict-ai"
+            verdict_badge = "🚨 Peringatan Deepfake"
+            verdict_title = "Terindikasi Suara AI / Deepfake"
+            verdict_desc = (
+                f"Model mendeteksi pola sintesis suara buatan AI dengan tingkat keyakinan "
+                f"<b>{p_ai * 100:.1f}%</b>."
+            )
+
+        st.markdown(
+            f"""
+            <div class="verdict-card {verdict_cls}">
+                <div class="verdict-label">{verdict_badge}</div>
+                <div class="verdict-title">{verdict_title}</div>
+                <p class="verdict-desc">{verdict_desc}</p>
+                <div class="prob-bar-wrap">
+                    <div class="prob-bar-human" style="width: {p_human * 100:.1f}%;"></div>
+                    <div class="prob-bar-ai" style="width: {p_ai * 100:.1f}%;"></div>
+                </div>
+                <div class="prob-bar-legend">
+                    <span>Manusia: {p_human * 100:.1f}%</span>
+                    <span>AI / Deepfake: {p_ai * 100:.1f}%</span>
+                </div>
+            </div>
+            """,
+            unsafe_allow_html=True,
+        )
 
         c1, c2, c3 = st.columns(3)
         c1.metric("Prob. Manusia", f"{p_human * 100:.1f}%")
@@ -469,10 +726,12 @@ def main():
             x_center = center_mel[np.newaxis, ...].astype(np.float32)
             cam = compute_gradcam(models[0], x_center, target_class=pred_class, conv_layer_name="last_conv_map")
 
-            fig, axes = plt.subplots(1, 3, figsize=(13, 3.6))
+            fig, axes = plt.subplots(1, 3, figsize=(13.5, 3.8), dpi=140)
+            fig.patch.set_alpha(0.0)
             t_axis = np.linspace(0, float(cfg.get("DURATION", DURATION)), len(y_center))
-            axes[0].plot(t_axis, y_center, color="#1f77b4", lw=0.7)
-            axes[0].set_title("Waveform (jendela 4,0 dtk)")
+            axes[0].plot(t_axis, y_center, color="#3b82f6", lw=0.75)
+            axes[0].grid(alpha=0.25, linestyle="--")
+            axes[0].set_title("Waveform (jendela 4,0 dtk)", fontsize=10, fontweight="bold")
             axes[0].set_xlabel("Waktu (detik)")
             axes[0].set_ylabel("Amplitudo")
 
